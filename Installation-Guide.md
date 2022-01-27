@@ -28,7 +28,7 @@ API gateway:
 
 **Start the Weather forecasting service**
 
-5. Go to the Weather forecasting service directory:
+5. Go to the Weather forecasting service directory:  
 `cd ..`  
 `cd weather-forecasting-service/`  
 `docker-compose up`  
