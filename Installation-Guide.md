@@ -26,12 +26,20 @@ API gateway:
 `cd data-retrieval-plotting-service/`   
 `docker-compose up` 
 
+Sample API end point:  
+http://localhost:8000/fetch/data?start_date=**&station=**&end_date=** 
+http://localhost:8000/fetch/data?start_date=2019-06-29T19:20&station=KCLE&end_date=2019-07-27T20:21. 
+
 **Start the Weather forecasting service**
 
 5. Go to the Weather forecasting service directory:  
 `cd ..`  
 `cd weather-forecasting-service/`  
 `docker-compose up`  
+
+Sample API end point:
+http://localhost:8000/fetch/weather?start_date=**&station=**
+http://localhost:8000/fetch/weather?start_date=2019-06-30T10:20&station=KCLE
 
 
 
