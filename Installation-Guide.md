@@ -4,9 +4,8 @@ Welcome to the terra wiki!
 
 Front end:
 
-API gateway:
 
-### Backend:
+API gateway:
 
 (Do the below steps in order).
 
@@ -14,15 +13,24 @@ API gateway:
 2. Create a docker network.  
   `docker network create terra_network`
 
+3. Change the directory to
+`cd api-gateway/`
+4. Run `docker-compose up --build`
+
+
+### Backend:
+
+
+
 **Start the Rabbit MQ service**
 
-3. Pull the rabbit MQ service from the docker hub and run the service.
+1. Pull the rabbit MQ service from the docker hub and run the service.
   `docker run -d --network terra_network --hostname rabbitmqhost \
  --name rabbitmq -p 15672:15672 -p 5672:5672 rabbitmq:3-management`
 
 **Start the data retrieval service**
 
-4. Go to the service directory and start the service, Run the below commands to start the Django data-retrieval and plotting service.  
+2. Go to the service directory and start the service, Run the below commands to start the Django data-retrieval and plotting service.  
 `cd data-retrieval-plotting-service/`   
 `docker-compose up --build` 
 
@@ -32,7 +40,7 @@ http://localhost:8000/fetch/data?start_date=2019-06-29T19:20&station=KCLE&end_da
 
 **Start the Weather forecasting service**
 
-5. Go to the Weather forecasting service directory:  
+3. Go to the Weather forecasting service directory:  
 `cd ..`  
 `cd weather-forecasting-service/`  
 `docker-compose up --build`  
