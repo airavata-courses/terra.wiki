@@ -20,7 +20,7 @@ API gateway:
 
 ### Backend:
 
-
+#### Starting Database services and message queue services
 
 **Start the Rabbit MQ service**
 
@@ -28,9 +28,19 @@ API gateway:
   `docker run -d --network terra_network --hostname rabbitmqhost \
  --name rabbitmq -p 15672:15672 -p 5672:5672 rabbitmq:3-management`
 
+**Start the MYSQL service**
+
+1. Go to team.terra
+`cd team.terra/DB_docker`  
+2. Build the SQL container. 
+`docker build . -t sql-standalone`  
+3. Run the SQL container on the same network    
+`docker run --name mysql-standalone --network terra_network -e MYSQL_ROOT_PASSWORD=Team_terra125 -d sql-standalone`  
+
+
 **Start the data retrieval service**
 
-2. Go to the service directory and start the service, Run the below commands to start the Django data-retrieval and plotting service.  
+1. Go to the service directory and start the service, Run the below commands to start the Django data-retrieval and plotting service.  
 `cd data-retrieval-plotting-service/`   
 `docker-compose up --build` 
 
@@ -40,7 +50,7 @@ http://localhost:8000/fetch/data?start_date=2019-06-29T19:20&station=KCLE&end_da
 
 **Start the Weather forecasting service**
 
-3. Go to the Weather forecasting service directory:  
+1. Go to the Weather forecasting service directory:  
 `cd ..`  
 `cd weather-forecasting-service/`  
 `docker-compose up --build`  
@@ -49,6 +59,15 @@ Sample API end point:
 http://localhost:8000/fetch/weather?start_date=**&station=** <br>
 http://localhost:8000/fetch/weather?start_date=2019-06-30T10:20&station=KCLE
 
+**Start Java Services**
+
+ 
+(Please wait till the SQL 3306 port is open, usually it takes 1-2 mins).  
+1. Build the Java session services docker container  
+`cd team.terra`  
+`docker build . -t team-terra`    
+2. Run the Springboot Java session management service container.  
+`docker run -p 8888:8888 --name service-sql --network terra_network -d team-terra`
 
 
 
