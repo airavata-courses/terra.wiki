@@ -25,7 +25,7 @@ API gateway:
 **Start the Rabbit MQ service**
 
 1. Pull the rabbit MQ service from the docker hub and run the service.
-  `docker run -d --network terra_network --hostname rabbitmqhost \
+  `docker run -d --network terra_network --hostname rabbitmqhost 
  --name rabbitmq -p 15672:15672 -p 5672:5672 rabbitmq:3-management`
 
 **Start the MYSQL service**
