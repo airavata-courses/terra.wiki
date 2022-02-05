@@ -31,7 +31,7 @@ API gateway:
 **Start the MYSQL service**
 
 1. Go to team.terra
-`cd team.terra/DB_docker`  
+`cd user.session.management/DB_docker`  
 2. Build the SQL container. 
 `docker build . -t sql-standalone`  
 3. Run the SQL container on the same network    
@@ -64,7 +64,7 @@ http://localhost:8000/fetch/weather?start_date=2019-06-30T10:20&station=KCLE
  
 (Please wait till the SQL 3306 port is open, usually it takes 1-2 mins).  
 1. Build the Java session services docker container  
-`cd team.terra`  
+`cd user.session.management/`  
 `docker build . -t team-terra`    
 2. Run the Springboot Java session management service container.  
 `docker run -p 8888:8888 --name service-sql --network terra_network -d team-terra`
