@@ -1,7 +1,32 @@
 
 
-### Architecture Diagram:🧐
+## Architecture Diagram:🧐
 ![image](https://user-images.githubusercontent.com/58596028/151851865-9b4aa924-f00e-443f-b99f-72bc99a7a863.png)
 
-### Installation Guide👨🏻‍💻
+## Installation Guide👨🏻‍💻
 [Installation page Wiki](https://github.com/airavata-courses/terra/wiki/Installation-Guide)
+
+## Technologies Used: 🧰
+1. Front end - React, Google Auth service.
+2. API gateway - FastAPI python. 
+3. User and Session Management  - Spring boot Java, DB: MYSQL.
+4. Data retrieval and Plotting - Django Python, AWS, RabbitMQ (producer). 
+5. Weather Forecasting - Python, RabbitMQ (consumer).
+
+## Authentication service:🔐
+Uses Google SSO for authenticating a user. 
+
+## API gateway: (Fast API, Python). 🌉
+API gateway routes all the requests to different microservices. It is written in Python and gets the input from the front end. Clear API's input and output with examples can be found in this file. 
+
+## User management and session service: 🤹‍♂️
+This app manages all the user tasks. Registration, creating new user, user history and tracks all the user activity. 
+
+## Data retrieval and plot Service: 📊
+This app receives start date, end date and the Radar location as input from the User through the API gateway. Using the inputs, it connects to the NexRad AWS bucket and downloads the appropriate file.   
+It extracts import information from the file and plots the Radar graph of Reflectivity levels.
+
+## Weather forecasting service. 🌤️
+Uses open source weather API to get more details about the weather on a particular day, the location selected by the user. The weather API is called by the Django app using the RabbitMQ message queue service. 
+
+
