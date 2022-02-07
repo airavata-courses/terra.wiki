@@ -1,15 +1,24 @@
 Welcome to the terra wiki!
 
+Pre-requisite Software packages:
+1. Docker (Ref: [Docker setup](https://docs.docker.com/get-docker/))
+2. Node (Ref:[Node setup](https://nodejs.dev/learn/how-to-install-nodejs))
+
 ## Installation
 
 Front end:
-
+1. Go to the front end directory.   
+`cd terra_project1_frontend/`  
+2. Install node project.   
+`npm install `
+3. Start the front end application
+`npm start`
 
 API gateway:
 
 (Do the below steps in order).
 
-1. Install docker. 
+1. Open the docker desktop app and make sure the docker daemon is up and running.  
 2. Create a docker network.  
   `docker network create terra_network`
 
@@ -62,7 +71,7 @@ http://localhost:8000/fetch/weather?start_date=2019-06-30T10:20&station=KCLE
 **Start Java Services**
 
  
-(Please wait till the SQL 3306 port is open, usually it takes 1-2 mins).  
+(Please wait till the SQL 3306 port is open, usually, it takes 1-2 mins).  
 1. Build the Java session services docker container  
 `cd user.session.management/`  
 `docker build . -t team-terra`    
