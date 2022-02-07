@@ -6,7 +6,7 @@ Pre-requisite Software packages:
 
 ## Installation
 
-Front end:
+### Front end:🖥️
 1. Go to the front end directory.   
 `cd terra_project1_frontend/`  
 2. Install node project.   
@@ -14,7 +14,7 @@ Front end:
 3. Start the front end application
 `npm start`
 
-API gateway:
+### API gateway:
 
 (Do the below steps in order).
 
@@ -27,7 +27,7 @@ API gateway:
 4. Run `docker-compose up --build`
 
 
-### Backend:
+### Backend:⚙️
 
 #### Starting Database services and message queue services
 
