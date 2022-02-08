@@ -8,7 +8,7 @@ Pre-requisite Software packages:
 
 ### Front end:🖥️
 1. Go to the front end directory.   
-`cd terra_project1_frontend/`  
+`cd UI/`  
 2. Install node project.   
 `npm install `
 3. Start the front end application
