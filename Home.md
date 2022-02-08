@@ -1,4 +1,5 @@
-
+## Napkin Diagram:
+<img src="https://i.imgur.com/Lq5PPSK.png" width="950" height="500">
 
 ## Architecture Diagram:🧐
 ![image](https://user-images.githubusercontent.com/58596028/151851865-9b4aa924-f00e-443f-b99f-72bc99a7a863.png)
