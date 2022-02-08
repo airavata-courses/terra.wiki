@@ -6,7 +6,8 @@
 ## UserFlow Diagram 😀
 ![](https://i.imgur.com/7xXPOks.png)
 ## Installation Guide👨🏻‍💻
-[Installation page Wiki](https://github.com/airavata-courses/terra/wiki/Installation-Guide)
+[Installation page Wiki](https://github.com/airavata-courses/terra/wiki/Installation-Guide)  
+Once the installation is done. Head to http://localhost:3000 to see the working app.
 
 ## Technologies Used: 🧰
 1. Front end - React, Google Auth service.
