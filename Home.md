@@ -16,7 +16,7 @@
 5. Weather Forecasting - Python, RabbitMQ (consumer).
 
 ## Authentication service:🔐
-Uses Google SSO for authenticating a user. 
+Uses Google SSO for authenticating a user. On registering with Google SSO, a user account is created with email address as the username and password is set to default as "asdfghjkl".
 
 ## API gateway:  🌉
 API gateway routes all the requests to different microservices. It is written in Python and gets the input from the front end. Clear API's input and output with examples can be found in this file. 
