@@ -14,7 +14,7 @@ Pre-requisite Software packages:
 3. Start the front end application
 `npm start`
 
-### API gateway:
+### API gateway: 🛡️
 
 (Do the below steps in order).
 
