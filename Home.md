@@ -1,5 +1,5 @@
 ## Napkin Diagram:
-<img src="https://i.imgur.com/Lq5PPSK.png" width="950" height="500">
+<img src="https://i.imgur.com/bwQLdnj.png" width="700" height="400">
 
 ## Architecture Diagram:🧐
 ![image](https://user-images.githubusercontent.com/58596028/151851865-9b4aa924-f00e-443f-b99f-72bc99a7a863.png)
@@ -21,7 +21,7 @@ Uses Google SSO for authenticating a user.
 API gateway routes all the requests to different microservices. It is written in Python and gets the input from the front end. Clear API's input and output with examples can be found in this file. 
 
 ## User management and session service: 🤹‍♂️
-This app manages all the user tasks. Registration, creating new user, user history and tracks all the user activity. 
+This app manages all the user tasks. Registration, validating existing user, user history and tracks all the user activity. 
 
 ## Data retrieval and plot Service: 📊
 This app receives start date, end date and the Radar location as input from the User through the API gateway. Using the inputs, it connects to the NexRad AWS bucket and downloads the appropriate file.   
