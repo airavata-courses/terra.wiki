@@ -1,6 +1,10 @@
 ## Napkin Diagram:🎯
 <img src="https://i.imgur.com/bwQLdnj.png" width="700" height="400">
 
+### What did we do?  
+Our application can give a clear idea about the reflectivity patterns near at any given radar station and location which can be really helpful to the scientific community for understanding weather patterns, storm patterns. 
+Our application is a scalable, fault-tolerant and cloud-native micro service solution.
+
 ## Architecture Diagram:🧐
 ![image](https://user-images.githubusercontent.com/58596028/151851865-9b4aa924-f00e-443f-b99f-72bc99a7a863.png)
 ## UserFlow Diagram 😀
