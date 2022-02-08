@@ -11,7 +11,9 @@ Our application is a scalable, fault-tolerant and cloud-native micro service sol
 ![](https://i.imgur.com/7xXPOks.png)
 ## Installation Guide👨🏻‍💻
 [Installation page Wiki](https://github.com/airavata-courses/terra/wiki/Installation-Guide)  
-Once the installation is done. Head to http://localhost:3000 to see the working app.
+
+## Demo:
+[![IMAGE ALT TEXT](https://yt-embed.herokuapp.com/embed?v=fPyJFPk9I38)](https://www.youtube.com/watch?v=fPyJFPk9I38 "Installation and demo")
 
 ## Technologies Used: 🧰
 1. Front end - React, Google Auth service.
