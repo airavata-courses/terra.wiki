@@ -3,7 +3,8 @@
 
 ## Architecture Diagram:🧐
 ![image](https://user-images.githubusercontent.com/58596028/151851865-9b4aa924-f00e-443f-b99f-72bc99a7a863.png)
-
+## UserFlow Diagram 😀
+![](https://i.imgur.com/7xXPOks.png)
 ## Installation Guide👨🏻‍💻
 [Installation page Wiki](https://github.com/airavata-courses/terra/wiki/Installation-Guide)
 
