@@ -1,4 +1,4 @@
-## Napkin Diagram:
+## Napkin Diagram:🎯
 <img src="https://i.imgur.com/bwQLdnj.png" width="700" height="400">
 
 ## Architecture Diagram:🧐
@@ -17,7 +17,7 @@
 ## Authentication service:🔐
 Uses Google SSO for authenticating a user. 
 
-## API gateway: (Fast API, Python). 🌉
+## API gateway:  🌉
 API gateway routes all the requests to different microservices. It is written in Python and gets the input from the front end. Clear API's input and output with examples can be found in this file. 
 
 ## User management and session service: 🤹‍♂️
