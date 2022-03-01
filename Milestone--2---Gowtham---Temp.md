@@ -1,5 +1,5 @@
 System Details:
-All the below tests are tested on the local machine with a Memory limit of 4GB and CPU limit of 4. 
+All the below tests are tested on the local machine with a Memory limit of 2GB and 2 CPUs. 
 
 Starting Kubernetes and each service is scaled to one container:
 <img width="1510" alt="image" src="https://user-images.githubusercontent.com/58596028/156053296-3bf10c9f-65c6-44c8-994c-ac24e8ed6c8b.png">
@@ -7,31 +7,46 @@ Starting Kubernetes and each service is scaled to one container:
 
 
 ## Testing results of weather forecast service:  
+Summary:
+| No of users  | Duration | Success rate | Comment |
+| -- | -- | --- | ------------- | 
+| 100  | 60  | 100% | Application is stable |
+| 500  | 60  | 93% | Application became unresponsive for few seconds |
+| 1000 | 60 | 61% | Application was down for some time due to massive load | 
+
+We are using a third party API(Open Weather API) internally for forecasting certain weather data. Since we are using the basic (unpaid) version in our application the results depend on the responsiveness of the external API. 
+
+### Detailed Analysis: 
+
 ### 100 users rampup time 60 seconds.   
-100 % Success rate. 
+100 % Success rate.   
 <img width="973" alt="image" src="https://user-images.githubusercontent.com/58596028/156236105-7638c787-c521-425a-b364-9c9052dd5600.png">  
 
 Response Time Graph:  
 <img width="798" alt="image" src="https://user-images.githubusercontent.com/58596028/156235795-71834471-d52b-42d6-a37f-94c93c7ff97b.png">  
 
-The average response time for 100 users is 371.03ms. 
+With 100 users in 60 seconds there are no failures. 
+
+***
 
 ### 500 users rampup time 60 seconds.
-Summary. 
+Summary.   
 <img width="563" alt="image" src="https://user-images.githubusercontent.com/58596028/156237916-133fdb0d-ac92-47b6-a4a5-a5e9ef183c26.png">
 
-Statistics:  
+Statistics:   
 <img width="1142" alt="image" src="https://user-images.githubusercontent.com/58596028/156237891-22e254e3-c055-4928-b43a-b445402146cb.png">
 
-Response Time:
+Response Time:  
 <img width="927" alt="image" src="https://user-images.githubusercontent.com/58596028/156238544-93d95263-b2f5-4798-a8f6-0efa7c152abf.png">
 
 With this load, the weather forecasting service started to crash. Out of 500 users  -> 36 users faced this issue. 
 
+***
+
 
 ### 1000 users rampup time 60 seconds.
 Summary:  
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/58596028/156237144-a78b9201-7e9d-41bb-bc25-206b5123a906.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/58596028/156237144-a78b9201-7e9d-41bb-bc25-206b5123a906.png">
 
 Statistics:  
 <img width="1156" alt="image" src="https://user-images.githubusercontent.com/58596028/156237129-85a9d38a-b4fa-4fe5-aced-91d328fa51f7.png">
@@ -42,10 +57,22 @@ Response Time:
 Total Transactions:  Pass vs Fail    
 <img width="931" alt="image" src="https://user-images.githubusercontent.com/58596028/156237510-a1df9cd0-f526-4be7-8954-5e0acbcd5f4f.png">
 
+With 1000 users in 60 seconds the weather forecasting service was down several times and consequently, the response times for certain users increased. 
 
-Plotting Service:
+***
 
-100 users 10 seconds.
+## Plotting Service:
+
+## Testing results of Plotting and download service:  
+Summary:
+| No of users  | Duration | Success rate | Comment |
+| -- | -- | --- | ------------- | 
+| 100  | 10  | 100% | Application is stable |
+| 1000  | 10  | 74% | Application became unresponsive for few seconds |
+| 1000  | 100  | 100% | Application is stable but became bit laggy |
+| 3000 | 100 | 61% | Application was down frequently at intermittent intervals for some time due to massive load | 
+
+### 100 users 10 seconds.
 <img width="933" alt="image" src="https://user-images.githubusercontent.com/58596028/156241204-8b68dafa-b33b-4404-8196-186cc1f9bb52.png">
 
 Success rate - 100%  
@@ -70,12 +97,12 @@ Response Times:
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/58596028/156248035-30940af5-b36b-4fae-9408-f7d58aba3260.png">
 
 
-### 3000 users in 500 seconds:
+### 3000 users in 100 seconds:
 Response over time:  
 <img width="977" alt="image" src="https://user-images.githubusercontent.com/58596028/156249566-e63f72ab-2b2f-4ba0-8e87-cd8771e2747b.png">
 
-
-
+This is an interesting graph, this is similar to the one in the lecture on the Zookeeper (cluster of 5 zookeeper servers with manually injected failures).
+Here as the load increased gradually the Kubernetes pod got crashed and was restarted. Once the pod was restarted the application became stable for some time and eventually faced the same issue again. 
 
 
 
