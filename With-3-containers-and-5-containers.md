@@ -1,4 +1,4 @@
-## Testing results of weather forecast service:  
+## Testing results of weather forecast service on 3 and 5 pods:  
 ### 3 pods
 
 <img width="1158" alt="image" src="https://user-images.githubusercontent.com/58596028/156307166-a713e207-d3c5-47c4-aefe-0e74a738cd3a.png">
@@ -24,17 +24,20 @@ Summary:
 Obs:
 Now with 5 replicas the availability of the application is improved and now it can handle up to 5700 users with an error rate of just 2%. Again this is a significant improvement of Load by adding one replica. 
 
-**The advantage of using Kubernetes was that the Kubernetes takes care of restarting a particular pod if there is a crash and re-routes the requests to other available pods in the service.  **
+***The advantage of using Kubernetes as a was that it takes care of restarting a particular pod if there is a crash and re-routes the requests to other available pods in the service.*** No manual intervention is needed. 
 
-## Plotting:
+## Testing results of Plotting and Downloading service on 3 and 5 pods:  
 
 ### 3 pods
 
 <img width="1161" alt="image" src="https://user-images.githubusercontent.com/58596028/156307404-50d74749-8347-44dd-96e6-478e6a188be0.png">
 Summary:
+
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
 | 6000  | 100  | 77% | Application was down for some time due to massive load |
+
+**Need to update**
 
 ### 5 pods
 
@@ -45,8 +48,9 @@ Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
 | 6000  | 100  | 95% | Application was stable most of the time |
-|10000| 100 | 10.2% | Applications was down for some time due to massive load |
- 
+|10000| 100 | **% | Applications was down for some time due to massive load |
+
+**Need to Update 
 
 ##
 Summary:  
@@ -56,9 +60,6 @@ Stats:
 <img width="991" alt="image" src="https://user-images.githubusercontent.com/58596028/156303536-6bfc0822-137e-48cd-a3d1-f4d952c628c5.png">
 
 
-
-Response Times:  
-<img width="810" alt="image" src="https://user-images.githubusercontent.com/58596028/156299356-cc134bbc-1e16-42d3-bca6-e241e6574828.png">
 When did Failed Transactions occur?
 <img width="797" alt="image" src="https://user-images.githubusercontent.com/58596028/156299426-d2fe20de-804e-47e4-a4b0-a894227ef5e2.png">
 
