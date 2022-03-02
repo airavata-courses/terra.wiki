@@ -1,5 +1,28 @@
-## Weather service
+## Testing results of weather forecast service:  
 ### 3 pods
+
+Summary:
+| No of users  | Duration | Success rate | Comment |
+| -- | -- | --- | ------------- | 
+| 2708  | 100  | 5.47% | Application is stable |
+| 5200  | 100  | 65% | Application was down for some time due to massive load |
+
+### 5 pods
+Summary:
+| No of users  | Duration | Success rate | Comment |
+| -- | -- | --- | ------------- | 
+| 5746  | 100  | 2.25% | Application is stable |
+| 7000  | 100  | 13.88% | Application was down for some time due to massive load but was relatively stable |
+
+## Plotting:
+
+Summary:
+| No of users  | Duration | Success rate | Comment |
+| -- | -- | --- | ------------- | 
+| 6000  | 100  | 28.47% | Application was down for some time due to massive load |
+| 6000  | 100  | 5.23% | Application was stable in most of the time |
+
+
 
 ##
 Summary:  
@@ -28,6 +51,9 @@ What services got down?
 
 
 ## Weather service 5 pods
+
+
+
 <img width="312" alt="image" src="https://user-images.githubusercontent.com/58596028/156299983-df9f7804-2ed9-4a41-8cc7-58e4230fd406.png">
 
 <img width="1004" alt="image" src="https://user-images.githubusercontent.com/58596028/156303749-b25abe92-3cd5-4268-8d84-f7d7f752127a.png">
@@ -48,13 +74,12 @@ What services got down?
 
 
 ## Plotting service - With 500 unique requests. 
-500 users 100 seconds
-<img width="1163" alt="image" src="https://user-images.githubusercontent.com/58596028/156273166-4fbdd452-f07e-47ba-9fa3-8784b35da971.png">
+
 
 Observation:
 2 of the 3 pods crashed.
 
-<img width="991" alt="image" src="https://user-images.githubusercontent.com/58596028/156273387-9ea7a78f-d0e3-45a8-8877-9f754be774de.png">
+
 Consequently, the response time for the initial part of the requests are less than 500 ms and then the request time bumped up and the load increased on each pod. 
 
 6000 users in 100 seconds
