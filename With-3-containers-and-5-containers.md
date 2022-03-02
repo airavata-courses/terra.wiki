@@ -4,15 +4,15 @@
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
-| 2708  | 100  | 5.47% | Application is stable |
+| 2708  | 100  | 96% | Application is stable |
 | 5200  | 100  | 65% | Application was down for some time due to massive load |
 
 ### 5 pods
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
-| 5746  | 100  | 2.25% | Application is stable |
-| 7000  | 100  | 13.88% | Application was down for some time due to massive load but was relatively stable |
+| 5746  | 100  | 98% | Application is stable |
+| 7000  | 100  | 86% | Application was down for some time due to massive load but was relatively stable |
 
 ## Plotting:
 
@@ -20,14 +20,13 @@ Summary:
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
-| 6000  | 100  | 28.47% | Application was down for some time due to massive load |
-| 6000  | 100  | 5.23% | Application was stable in most of the time |
+| 6000  | 100  | 77% | Application was down for some time due to massive load |
 
 ### 5 pods
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
-| 6000  | 100  | 5.23% | Application was stable most of the time |
+| 6000  | 100  | 95% | Application was stable most of the time |
 |10000| 100 | 10.2% | Applications was down for some time due to massive load |
  
 
