@@ -16,13 +16,20 @@ Summary:
 
 ## Plotting:
 
+### 3 pods
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
 | 6000  | 100  | 28.47% | Application was down for some time due to massive load |
 | 6000  | 100  | 5.23% | Application was stable in most of the time |
 
-
+### 5 pods
+Summary:
+| No of users  | Duration | Success rate | Comment |
+| -- | -- | --- | ------------- | 
+| 6000  | 100  | 5.23% | Application was stable most of the time |
+|10000| 100 | 10.2% | Applications was down for some time due to massive load |
+ 
 
 ##
 Summary:  
