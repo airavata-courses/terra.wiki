@@ -1,28 +1,46 @@
 ## Testing results of weather forecast service:  
 ### 3 pods
 
+<img width="1158" alt="image" src="https://user-images.githubusercontent.com/58596028/156307166-a713e207-d3c5-47c4-aefe-0e74a738cd3a.png">
+
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
 | 2708  | 100  | 96% | Application is stable |
 | 5200  | 100  | 65% | Application was down for some time due to massive load |
 
+Obs:
+With 1 pod/replica in the weather forecasting service for 500 users, the error was 7% but with 2 pods now our application can handle up to 2700 users with a 4% error rate. This is a massive improvement in terms of fault tolerance.
+
 ### 5 pods
+<img width="1153" alt="image" src="https://user-images.githubusercontent.com/58596028/156306962-f0672fad-9eaa-4436-b4a0-2cb1792e3d6f.png">
+
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
 | 5746  | 100  | 98% | Application is stable |
 | 7000  | 100  | 86% | Application was down for some time due to massive load but was relatively stable |
 
+Obs:
+Now with 5 replicas the availability of the application is improved and now it can handle up to 5700 users with an error rate of just 2%. Again this is a significant improvement of Load by adding one replica. 
+
+**The advantage of using Kubernetes was that the Kubernetes takes care of restarting a particular pod if there is a crash and re-routes the requests to other available pods in the service.  **
+
 ## Plotting:
 
 ### 3 pods
+
+<img width="1161" alt="image" src="https://user-images.githubusercontent.com/58596028/156307404-50d74749-8347-44dd-96e6-478e6a188be0.png">
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
 | 6000  | 100  | 77% | Application was down for some time due to massive load |
 
 ### 5 pods
+
+<img width="1152" alt="image" src="https://user-images.githubusercontent.com/58596028/156307454-a140516d-ccc5-46e7-9219-06da802540e2.png">
+
+
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
