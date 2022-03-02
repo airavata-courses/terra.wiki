@@ -1,5 +1,5 @@
 System Details:
-All the below tests are tested on the local machine with a Memory limit of 2GB and 2 CPUs. 
+<b> All the below tests are tested on the local machine with a Memory limit of 2GB and 2 CPUs. 
 
 Starting Kubernetes and each service is scaled to one container:
 <img width="1510" alt="image" src="https://user-images.githubusercontent.com/58596028/156053296-3bf10c9f-65c6-44c8-994c-ac24e8ed6c8b.png">
@@ -15,6 +15,7 @@ Summary:
 | 1000 | 60 | 61% | Application was down for some time due to massive load | 
 
 We are using a third-party API(Open Weather API) internally for forecasting certain weather data. Since we are using the basic (unpaid) version in our application the results depend on the responsiveness of the external API. 
+**The weather forecasting service with just one pod/replica was successfully able to handle 100 users in 60 seconds.** 
 
 ### Detailed Analysis: 
 
@@ -74,7 +75,6 @@ Summary:
 
 Note: The reason the response times is better and sometimes less than 1-10 seconds is because of the local cache. Every time an image is processed we are storing the information of the metadata (start_date, end_date, station ) with the accessible public URL for the plot. Hence only the initial requests take time and for the subsequent requests on the same data, it is fetched directly from the local database without performing the memory intensive plotting again. 
 
-To mitigate this issue, we tested the application with completely new data everytime a user requests using the CSVConfig in Jmeter. The performance on this data was very bad. 
 
 ### 100 users 10 seconds.
 <img width="933" alt="image" src="https://user-images.githubusercontent.com/58596028/156241204-8b68dafa-b33b-4404-8196-186cc1f9bb52.png">
@@ -100,6 +100,7 @@ Statistics:
 Response Times:
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/58596028/156248035-30940af5-b36b-4fae-9408-f7d58aba3260.png">
 
+Obs: 1000 users in 10 seconds is a massive load for a 2 GB machine with 2 cpus to handle lot of memory intensive tasks. But with 1000 users in 100 seconds was performing well with out any errors as the Transactions/second are reduced by a factor of 10. 
 
 ### 3000 users in 100 seconds:
 Response over time:  
