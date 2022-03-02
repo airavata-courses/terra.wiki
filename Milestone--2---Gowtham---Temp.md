@@ -14,7 +14,7 @@ Summary:
 | 500  | 60  | 93% | Application became unresponsive for few seconds |
 | 1000 | 60 | 61% | Application was down for some time due to massive load | 
 
-We are using a third party API(Open Weather API) internally for forecasting certain weather data. Since we are using the basic (unpaid) version in our application the results depend on the responsiveness of the external API. 
+We are using a third-party API(Open Weather API) internally for forecasting certain weather data. Since we are using the basic (unpaid) version in our application the results depend on the responsiveness of the external API. 
 
 ### Detailed Analysis: 
 
@@ -72,6 +72,10 @@ Summary:
 | 1000  | 100  | 100% | Application is stable but became bit laggy |
 | 3000 | 100 | 61% | Application was down frequently at intermittent intervals for some time due to massive load | 
 
+Note: The reason the response times is better and sometimes less than 1-10 seconds is because of the local cache. Every time an image is processed we are storing the information of the metadata (start_date, end_date, station ) with the accessible public URL for the plot. Hence only the initial requests take time and for the subsequent requests on the same data, it is fetched directly from the local database without performing the memory intensive plotting again. 
+
+To mitigate this issue, we tested the application with completely new data everytime a user requests using the CSVConfig in Jmeter. The performance on this data was very bad. 
+
 ### 100 users 10 seconds.
 <img width="933" alt="image" src="https://user-images.githubusercontent.com/58596028/156241204-8b68dafa-b33b-4404-8196-186cc1f9bb52.png">
 
@@ -102,7 +106,7 @@ Response over time:
 <img width="977" alt="image" src="https://user-images.githubusercontent.com/58596028/156249566-e63f72ab-2b2f-4ba0-8e87-cd8771e2747b.png">
 
 This is an interesting graph, this is similar to the one in the lecture on the Zookeeper (cluster of 5 zookeeper servers with manually injected failures).
-Here as the load increased gradually the Kubernetes pod got crashed and was restarted. Once the pod was restarted the application became stable for some time and eventually faced the same issue again. 
+Here as the load increased gradually the Kubernetes pod got crashed and was restarted. Once the pod was restarted the application became stable for some time and eventually faced the same load issue again. 
 
 
 
