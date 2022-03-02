@@ -4,8 +4,12 @@
 ##
 Summary:  
 <img width="339" alt="image" src="https://user-images.githubusercontent.com/58596028/156299285-b3ce6ec3-7458-4644-9092-5ee5bb658c5a.png">
-Stats:  
-<img width="919" alt="image" src="https://user-images.githubusercontent.com/58596028/156299317-085d0b18-0145-4d20-b200-35f7b486c538.png">
+
+Stats:
+<img width="991" alt="image" src="https://user-images.githubusercontent.com/58596028/156303536-6bfc0822-137e-48cd-a3d1-f4d952c628c5.png">
+
+
+
 Response Times:  
 <img width="810" alt="image" src="https://user-images.githubusercontent.com/58596028/156299356-cc134bbc-1e16-42d3-bca6-e241e6574828.png">
 When did Failed Transactions occur?
@@ -14,7 +18,8 @@ When did Failed Transactions occur?
 ### 3 pods - 5200 users in 100 seconds
 <img width="344" alt="image" src="https://user-images.githubusercontent.com/58596028/156299551-9539f8a9-3436-40fb-962e-3789777f181e.png">
 
-<img width="916" alt="image" src="https://user-images.githubusercontent.com/58596028/156303118-287c16e5-8337-49dc-9e92-f89c0e497e30.png">
+<img width="1321" alt="image" src="https://user-images.githubusercontent.com/58596028/156303593-0a536740-064e-4599-94d4-334ecabc09c1.png">
+
 
 <img width="806" alt="image" src="https://user-images.githubusercontent.com/58596028/156303153-d3c78433-f212-4395-8f2e-5add0e331df6.png">
 
@@ -25,18 +30,20 @@ What services got down?
 ## Weather service 5 pods
 <img width="312" alt="image" src="https://user-images.githubusercontent.com/58596028/156299983-df9f7804-2ed9-4a41-8cc7-58e4230fd406.png">
 
-<img width="910" alt="image" src="https://user-images.githubusercontent.com/58596028/156300008-74669551-c8da-4dad-b810-8fff6bc5cd91.png">
+<img width="1004" alt="image" src="https://user-images.githubusercontent.com/58596028/156303749-b25abe92-3cd5-4268-8d84-f7d7f752127a.png">
 
-<img width="786" alt="image" src="https://user-images.githubusercontent.com/58596028/156300038-62a26a70-2479-4449-a43c-7fc825e76f19.png">
+
+<img width="1064" alt="image" src="https://user-images.githubusercontent.com/58596028/156303702-48567d6b-fd35-4523-b1a2-d88502e744e2.png">
 
 <img width="762" alt="image" src="https://user-images.githubusercontent.com/58596028/156300062-cbd9ac88-e2cc-4514-b033-0d22e973ceb0.png">
 
 ## Weather service 5 pods 7000 users. 
 <img width="344" alt="image" src="https://user-images.githubusercontent.com/58596028/156300132-00a2a179-33e5-4f31-9fb9-7214a400281f.png">
 
-<img width="907" alt="image" src="https://user-images.githubusercontent.com/58596028/156300145-da9bf2ed-8164-41de-9a6f-f08b51b7d862.png">
+<img width="996" alt="image" src="https://user-images.githubusercontent.com/58596028/156303784-aca9e662-514e-4e03-9df5-29ae7024405a.png">
 
-<img width="765" alt="image" src="https://user-images.githubusercontent.com/58596028/156302146-8c0faeca-6297-430f-a3ff-b63e3eb7f3ab.png">
+<img width="1048" alt="image" src="https://user-images.githubusercontent.com/58596028/156303858-43680ae2-a883-41b7-b469-4e6953fa0ad3.png">
+
 
 
 
