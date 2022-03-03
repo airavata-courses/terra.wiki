@@ -1,5 +1,5 @@
 ## Testing results of weather forecast service on 3 and 5 pods:  
-### 3 pods
+#### 3 pods Summary
 
 <img width="1158" alt="image" src="https://user-images.githubusercontent.com/58596028/156307166-a713e207-d3c5-47c4-aefe-0e74a738cd3a.png">
 
@@ -12,7 +12,7 @@ Summary:
 Obs:
 With 1 pod/replica in the weather forecasting service for 500 users, the error was 7% but with 2 pods now our application can handle up to 2700 users with a 4% error rate. This is a massive improvement in terms of fault tolerance.
 
-### 5 pods
+#### 5 pods Summary
 <img width="1153" alt="image" src="https://user-images.githubusercontent.com/58596028/156306962-f0672fad-9eaa-4436-b4a0-2cb1792e3d6f.png">
 
 Summary:
@@ -52,7 +52,7 @@ Summary:
 
 **Need to Update 
 
-##
+## Weather Forecasting 3 pods Analysis
 Summary:  
 <img width="339" alt="image" src="https://user-images.githubusercontent.com/58596028/156299285-b3ce6ec3-7458-4644-9092-5ee5bb658c5a.png">
 
@@ -63,20 +63,30 @@ Stats:
 When did Failed Transactions occur?
 <img width="797" alt="image" src="https://user-images.githubusercontent.com/58596028/156299426-d2fe20de-804e-47e4-a4b0-a894227ef5e2.png">
 
+The application was able to handle load initially without any trouble. After a minute two pods were down and hence there was significant transactions that were lost during that time.
+
 ### 3 pods - 5200 users in 100 seconds
+With an increased load to 3 pods, the failure rate of an HTTP request also increased. 
+
 <img width="344" alt="image" src="https://user-images.githubusercontent.com/58596028/156299551-9539f8a9-3436-40fb-962e-3789777f181e.png">
+
 
 <img width="1321" alt="image" src="https://user-images.githubusercontent.com/58596028/156303593-0a536740-064e-4599-94d4-334ecabc09c1.png">
 
+Response rate:
 
 <img width="806" alt="image" src="https://user-images.githubusercontent.com/58596028/156303153-d3c78433-f212-4395-8f2e-5add0e331df6.png">
+
+Since there were many failures the response time for these transactions are increased. 
 
 What services got down?
 <img width="787" alt="image" src="https://user-images.githubusercontent.com/58596028/156299770-eb62b3fe-7b99-40c5-91ba-3e8ff5c6e947.png">
 
+It can be clearly for a significant amount of time there were failed transactions. 
 
 ## Weather service 5 pods
 
+With 5 pods the performance was improved, the number of requests the service can handle is now close to 5700 in 100 seconds.
 
 
 <img width="312" alt="image" src="https://user-images.githubusercontent.com/58596028/156299983-df9f7804-2ed9-4a41-8cc7-58e4230fd406.png">
@@ -88,6 +98,8 @@ What services got down?
 
 <img width="762" alt="image" src="https://user-images.githubusercontent.com/58596028/156300062-cbd9ac88-e2cc-4514-b033-0d22e973ceb0.png">
 
+There were not many failed transactions here.
+
 ## Weather service 5 pods 7000 users. 
 <img width="344" alt="image" src="https://user-images.githubusercontent.com/58596028/156300132-00a2a179-33e5-4f31-9fb9-7214a400281f.png">
 
@@ -95,7 +107,10 @@ What services got down?
 
 <img width="1048" alt="image" src="https://user-images.githubusercontent.com/58596028/156303858-43680ae2-a883-41b7-b469-4e6953fa0ad3.png">
 
+With further increasing the load out of 7048 samples 978 samples are failed. 
 
+
+***In conclusion, From 1 pod to 3 pods to 5 pods the fault-tolerant capacity of the machine improved. Especially with 1 pod where there is a single point of failure the service could not handle much load.***
 
 
 ## Plotting service - With 500 unique requests. 
