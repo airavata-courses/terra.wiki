@@ -113,16 +113,10 @@ With further increasing the load out of 7048 samples 978 samples are failed.
 ***In conclusion, From 1 pod to 3 pods to 5 pods the fault-tolerant capacity of the machine improved. Especially with 1 pod where there is a single point of failure the service could not handle much load.***
 
 
-## Plotting service - With 500 unique requests. 
+## Plotting service - With 6000 unique requests. 
 
+6000 users in 100 seconds:
 
-Observation:
-2 of the 3 pods crashed.
-
-
-Consequently, the response time for the initial part of the requests are less than 500 ms and then the request time bumped up and the load increased on each pod. 
-
-6000 users in 100 seconds
 <img width="347" alt="image" src="https://user-images.githubusercontent.com/58596028/156302330-4cd1c1dc-6a7c-4189-88af-28a9933a6228.png">
 
 <img width="906" alt="image" src="https://user-images.githubusercontent.com/58596028/156302342-20590cbb-2860-4c8c-ae20-4c808d59ce75.png">
