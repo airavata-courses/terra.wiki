@@ -7,7 +7,7 @@ The APIs were hosted in a local machine and monitored for the different loads. B
 ## Statistics
 ![](https://user-images.githubusercontent.com/88348124/156461871-e4b70192-08e1-4166-8a0f-f065d4965bf4.png)
 
-# 5K Users
+# 1K Users
 ## Request Summary
 ![Summary_5k_Users](https://user-images.githubusercontent.com/88348124/156464755-929f1911-9671-4a7a-9e42-0e759b7b942b.png)
 ## Response Time
@@ -15,4 +15,14 @@ The APIs were hosted in a local machine and monitored for the different loads. B
 ## Statistics
 ![Statistics_5k_Users](https://user-images.githubusercontent.com/88348124/156464922-d1bd30bc-059e-46ca-97a4-7eb9e6e84174.png)
 
-# 
+# 5K Users
+## Request Summary
+![Request_Summary_5kk_Users](https://user-images.githubusercontent.com/88348124/156475551-701244dd-7dd2-4ac4-b412-9b0067acd3e9.png)
+## Response Times
+![Response_Times_5kk_Users](https://user-images.githubusercontent.com/88348124/156475577-5b161785-29ae-42d7-a568-c8ad466948b9.png)
+## Statistics
+![Statistics_5kk_Users](https://user-images.githubusercontent.com/88348124/156475605-115b39e1-3dd9-407c-83e5-aa7b5dee0034.png)
+## Throughput
+![Throughput_5kk_Users](https://user-images.githubusercontent.com/88348124/156475634-7be8aff5-d6f7-4323-ac7e-02962bc1e670.png)
+
+
