@@ -9,9 +9,10 @@ The application performed well. It was able to provide responses to each of the 
 Out of the 30 requests performed, 29 had a response time of less than 500ms. Just 1 request(User Log service) had a response time of less than 1500ms.
 ## Statistics
 ![](https://user-images.githubusercontent.com/88348124/156461871-e4b70192-08e1-4166-8a0f-f065d4965bf4.png)
-
+As we could see, user registration-local performed well. It had a response time of 3ms while the User History Log performed poorly. It had a response time of 544ms.
 
 # 1K Users
+We continued to test the application for 50, 100, 500 users. The services started failing from 10 users. We continued to test our application for 1k to 5k users. The results from these two loaded users were distinguishable.
 ## Request Summary
 ![Summary_5k_Users](https://user-images.githubusercontent.com/88348124/156464755-929f1911-9671-4a7a-9e42-0e759b7b942b.png)
 ## Response Time
