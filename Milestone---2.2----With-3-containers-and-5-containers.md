@@ -117,6 +117,7 @@ With further increasing the load out of 7048 samples 978 samples are failed.
 
 ## Plotting service - With 6000 unique requests. 
 
+### With 3 pods
 6000 users in 100 seconds:
 
 <img width="347" alt="image" src="https://user-images.githubusercontent.com/58596028/156302330-4cd1c1dc-6a7c-4189-88af-28a9933a6228.png">
@@ -125,7 +126,7 @@ With further increasing the load out of 7048 samples 978 samples are failed.
 
 <img width="804" alt="image" src="https://user-images.githubusercontent.com/58596028/156302459-f6e1729e-6c92-4127-b353-e5f02bc26087.png">
 
-With 5 pods and 6000 users
+### With 5 pods and 6000 users
 
 <img width="354" alt="image" src="https://user-images.githubusercontent.com/58596028/156302536-7ef703a9-88e6-4987-8271-df4d5029f2ab.png">
 
@@ -135,10 +136,10 @@ With 5 pods and 6000 users
 
 <img width="793" alt="image" src="https://user-images.githubusercontent.com/58596028/156302616-317bc165-561e-40f3-b479-010010a340ab.png">
 
+The error rate for 6000 users improved when the pods are 5.
 
 # Conclusion:
 1. In all the cases increasing the number of pods improved the throughput of the application. 
 2. Kubernetes eases out many things. It takes care of Routing, running pods, Service discovery, restarting failed pods, Load Balancer.
-
 
 
