@@ -2,14 +2,14 @@ The APIs were hosted in a local machine and monitored for the different loads by
 # 5 users
 Just to start with, initially while testing, we had created 5 users. Attached is the performance of the application from different views.
 ## Request Summary
-The application performed well. It was able to provide responses to each of the services requested, in time.
 ![](https://user-images.githubusercontent.com/88348124/156461825-f91dc208-9012-45f2-bb97-67260e426633.png)
+The application performed well. It was able to provide responses to each of the services requested, in time.
 ## Response Time
-Out of the 30 requests performed, 29 had a response time of less than 500ms. Just 1 request(User Log service) had a response time of less than 1500ms.
 ![](https://user-images.githubusercontent.com/88348124/156461856-219e041f-044e-4fdc-a878-078457319b58.png)
+Out of the 30 requests performed, 29 had a response time of less than 500ms. Just 1 request(User Log service) had a response time of less than 1500ms.
 ## Statistics
-
 ![](https://user-images.githubusercontent.com/88348124/156461871-e4b70192-08e1-4166-8a0f-f065d4965bf4.png)
+
 
 # 1K Users
 ## Request Summary
