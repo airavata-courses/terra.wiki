@@ -15,7 +15,7 @@ As we could see, user registration-local performed well. It had a response time 
 We continued to test the application for 50, 100, 500 users. The services started failing from 10 users. We continued to test our application for 1k to 5k users. The results from these two groups of users were distinguishable.
 
 ## Request Summary
-![Summary_5k_Users](https://user-images.githubusercontent.com/88348124/156464755-929f1911-9671-4a7a-9e42-0e759b7b942b.png) </br>
+![Summary_5k_Users](https://user-images.githubusercontent.com/88348124/156464755-929f1911-9671-4a7a-9e42-0e759b7b942b.png) <br>
 As we could see from the above figure, a few backend services failed to provide the response. 
 
 ## Response Time
@@ -27,8 +27,9 @@ The responses of all the services were high as time passed by. The User Session 
 As we could see, more than 50% of the User Session Log, and User History Log services failed. It is quite noticeable that the body of these two requests is small as compared with the body of other services. Moreover, there is no validation to store these two bodies in the database. The conclusion at the end.
 
 # 5K Users
+The system behaved comparatively well for 5k users than 1k users. Following are the measurements of the system from different parameters.
 ## Request Summary
-![Request_Summary_5kk_Users](https://user-images.githubusercontent.com/88348124/156475551-701244dd-7dd2-4ac4-b412-9b0067acd3e9.png)
+![Request_Summary_5kk_Users](https://user-images.githubusercontent.com/88348124/156475551-701244dd-7dd2-4ac4-b412-9b0067acd3e9.png) <br>
 As we have seen the summary for 1k users previously, it is surprising to see that fewer services had failed in 5k users than in 1k. In 1k, 16.93% of service requests failed, while in 5k, 14.82% of requests failed.
 
 ## Response Times
