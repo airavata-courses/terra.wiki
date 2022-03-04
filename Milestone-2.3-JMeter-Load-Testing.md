@@ -44,6 +44,14 @@ The same services, User Log, and User History behaved differently for 5k users. 
 ![Throughput_5kk_Users](https://user-images.githubusercontent.com/88348124/156475634-7be8aff5-d6f7-4323-ac7e-02962bc1e670.png)
 The throughput of the system reduced as time passed by.
 
-## Conclusion
-
+# Conclusion
+From comparing the system behavior for 5, 1k, and 5k users, we could conclude that: <br>
+* The system was stable for 5 users. It was able to serve all the requests and respond in time.
+* The system started failing from 10 users (the results can be seen in the branch), but we compared here the results of 1k and 5k users, as the responses were not as expected. We could expect that it would behave worst in 5k than in 1k users, but it did not. 
+* For 1k and 5k users, the service which failed was common, User Log History and User Session History. In 1k users, the failure rate was more than 50% for these two services, while in 5k users, the failure rate was less than 45% for the same services.
+* The request bodies of these two services are comparatively small than the remaining services moreover, there is no validation to persist these bodies in the database.
+* It is to note that, the bodies of these two services will be always persisted in the database without any validation. While the other services require validation before persisting the entities.
+* In this case, the bodies of User Log Service and User History Services are stored, The others are not stored as they are validated and if a similar entry exists, it is not stored.
+* So we can say that persisting of the entities is time-consuming as it is creating a delay in the application, affecting the throughput.
+* If we were to scale the application, probably vertical scaling would solve this issue, as we need more power and maybe another instance of database would make the throughput of the application high.
 
