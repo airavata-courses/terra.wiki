@@ -13,23 +13,36 @@ As we could see, user registration-local performed well. It had a response time 
 
 # 1K Users
 We continued to test the application for 50, 100, 500 users. The services started failing from 10 users. We continued to test our application for 1k to 5k users. The results from these two groups of users were distinguishable.
-## Request Summary
-![Summary_5k_Users](https://user-images.githubusercontent.com/88348124/156464755-929f1911-9671-4a7a-9e42-0e759b7b942b.png)
 
+## Request Summary
+![Summary_5k_Users](https://user-images.githubusercontent.com/88348124/156464755-929f1911-9671-4a7a-9e42-0e759b7b942b.png) </br>
+As we could see from the above figure, a few backend services failed to provide the response. 
 
 ## Response Time
 ![Response_Times_5k_Users](https://user-images.githubusercontent.com/88348124/156464888-b98d31e9-f6db-4ff0-8c9a-b9b6a739ad33.png)
+The responses of all the services were high as time passed by. The User Session Log and User History log took longer to respond and some of them eventually failed.
+
 ## Statistics
 ![Statistics_5k_Users](https://user-images.githubusercontent.com/88348124/156464922-d1bd30bc-059e-46ca-97a4-7eb9e6e84174.png)
+As we could see, more than 50% of the User Session Log, and User History Log services failed. It is quite noticeable that the body of these two requests is small as compared with the body of other services. Moreover, there is no validation to store these two bodies in the database. The conclusion at the end.
 
 # 5K Users
 ## Request Summary
 ![Request_Summary_5kk_Users](https://user-images.githubusercontent.com/88348124/156475551-701244dd-7dd2-4ac4-b412-9b0067acd3e9.png)
+As we have seen the summary for 1k users previously, it is surprising to see that fewer services had failed in 5k users than in 1k. In 1k, 16.93% of service requests failed, while in 5k, 14.82% of requests failed.
+
 ## Response Times
 ![Response_Times_5kk_Users](https://user-images.githubusercontent.com/88348124/156475577-5b161785-29ae-42d7-a568-c8ad466948b9.png)
+Again, the same services, User Log, and User History had a delay to respond.
+
 ## Statistics
 ![Statistics_5kk_Users](https://user-images.githubusercontent.com/88348124/156475605-115b39e1-3dd9-407c-83e5-aa7b5dee0034.png)
+The same services, User Log, and User History behaved differently for 5k users. In 1k users, more than 50% of these two services failed. While in 5k users, the failure rate reduced to less than 45% for both of these services.
+
 ## Throughput
 ![Throughput_5kk_Users](https://user-images.githubusercontent.com/88348124/156475634-7be8aff5-d6f7-4323-ac7e-02962bc1e670.png)
+The throughput of the system reduced as time passed by.
+
+## Conclusion
 
 
