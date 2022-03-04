@@ -2,7 +2,7 @@ The APIs were hosted in a local machine and monitored for the different loads by
 # 5 users
 Just to start with, initially while testing, we had created 5 users. Attached is the performance of the application from different views.
 ## Request Summary
-![](https://user-images.githubusercontent.com/88348124/156461825-f91dc208-9012-45f2-bb97-67260e426633.png)
+![](https://user-images.githubusercontent.com/88348124/156461825-f91dc208-9012-45f2-bb97-67260e426633.png) <br>
 The application performed well. It was able to provide responses to each of the services requested, in time.
 ## Response Time
 ![](https://user-images.githubusercontent.com/88348124/156461856-219e041f-044e-4fdc-a878-078457319b58.png)
