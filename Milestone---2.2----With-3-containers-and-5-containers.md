@@ -35,9 +35,10 @@ Summary:
 
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
+| 3000  | 100  | 100% | Application was stable for most of the time but became lagged a bit after a couple of minutes.  |
 | 6000  | 100  | 77% | Application was down for some time due to massive load |
 
-**Need to update**
+Obs: For 3000 users the application was stable but for 6000 users in 100 seconds the application became fairly unstable. 
 
 ### 5 pods
 
@@ -48,9 +49,10 @@ Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
 | 6000  | 100  | 95% | Application was stable most of the time |
-|10000| 100 | **% | Applications was down for some time due to massive load |
+|7000| 100 | 60% | Applications was down for some time due to massive load |
 
-**Need to Update 
+Obs: For 6000 users the application was stable performed better than 3 pods. 
+
 
 ## Weather Forecasting 3 pods Analysis
 Summary:  
@@ -134,6 +136,9 @@ With 5 pods and 6000 users
 <img width="793" alt="image" src="https://user-images.githubusercontent.com/58596028/156302616-317bc165-561e-40f3-b479-010010a340ab.png">
 
 
+# Conclusion:
+1. In all the cases increasing the number of pods improved the throughput of the application. 
+2. Kubernetes eases out many things. It takes care of Routing, running pods, Service discovery, restarting failed pods, Load Balancer.
 
 
 
