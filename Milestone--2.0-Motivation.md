@@ -35,3 +35,5 @@ With these steps, you should see the application running.
 ## Load Testing
 Load testing is performed using Jmeter. For each service, we tested the maximum throughput that is possible with 1, 3 and 5 replicas with different ramp-up times. 
 
+Known issues:
+* Kubernetes not scaling down when load is decreased. ([#42](https://github.com/airavata-courses/terra/issues/42))
