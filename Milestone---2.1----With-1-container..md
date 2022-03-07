@@ -110,6 +110,11 @@ This is an interesting graph, this is similar to the one in the lecture on the Z
 Here as the load increased gradually the Kubernetes pod got crashed and was restarted. Once the pod was restarted the application became stable for some time and eventually faced the same load issue again. 
 
 
+### Conclusion:
+* Spike testing is performed on the plotting and data retrieval service by using smaller ramp up times. 
+* Load testing is performed on the plotting and data retrieval service with increasing load. 
+* All the results are tabulated
+
 
 
 
