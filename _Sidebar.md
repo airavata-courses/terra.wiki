@@ -1,3 +1,9 @@
+Milestone - 1:  
+
+[Home](https://github.com/airavata-courses/terra/wiki)
+* [Installment Guide](https://github.com/airavata-courses/terra/wiki/Installation-Guide)
+* [Unit testing, CI-CD](https://github.com/airavata-courses/terra/wiki/Unit-Testing,-CI-and-CD)
+
 Milestone - 2:  
 
 [Motivation](https://github.com/airavata-courses/terra/wiki/Milestone--2.0-Motivation)
