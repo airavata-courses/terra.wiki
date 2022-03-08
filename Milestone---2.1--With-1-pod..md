@@ -10,6 +10,8 @@ Starting Kubernetes and each service is scaled to one container:
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
+| 100  | 10  | 100% | Application is stable |
+| 500  | 10  | 20% | Application was down |
 | 100  | 60  | 100% | Application is stable |
 | 500  | 60  | 93% | Application became unresponsive for few seconds |
 | 1000 | 60 | 61% | Application was down for some time due to massive load | 
