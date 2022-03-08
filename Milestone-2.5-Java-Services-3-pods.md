@@ -21,7 +21,7 @@ Compared with 5k users as seen above, fewer services failed this time.
 The system was able to serve all the requests evenly. except for fewer services, the response time was high.
 ## Errors
 ![Errors_3_Pods_6k_users](https://user-images.githubusercontent.com/88348124/157138383-5e9cd3b6-939b-445a-b652-168bb5fc4c43.png)
-Compared with the error in the 5k setting, 6k users had fewer errors. Most of them were 500, internal Server Error. This type of error was unseen in 5k user setting.
+Compared with the error in the 5k setting, 6k users had fewer errors. Most of them were 500, internal Server Error. This type of error was unseen in the 5k user setting.
 
 # 5K users, 100 seconds
 We tested the remaining services, which were not discussed above; User History [Get] and User History Log, for 5k users, 100 seconds. 
@@ -30,5 +30,10 @@ We tested the remaining services, which were not discussed above; User History [
 The User History [Get] gets the search history of the user. While the User History Log posts the user search history.
 ## Response Time
 ![Response_Times_3_pods_5K_Users_history](https://user-images.githubusercontent.com/88348124/157140660-9bbe39f7-310d-425e-9be3-05fd58674e42.png)
+## Errors
+![Errors_3_Pods_5k_users_history](https://user-images.githubusercontent.com/88348124/157144780-a8eb6d2e-6f0e-4f2e-9170-871fd2061f42.png)
+Most of the errors were Connection exceptions. Maybe the services were starving for too long and eventually, the request was timed out. 
 
+# Conclusion
+If we were to scale the system, we could add more services and 1-2 more database instances. If we see the errors in this setting, most were due to request starvation, and then the request was timed out.
 
