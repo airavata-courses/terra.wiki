@@ -24,6 +24,10 @@ The system was able to serve all the requests evenly. except for fewer services,
 Compared with the error in the 5k setting, 6k users had fewer errors. Most of them were 500, internal Server Error. This type of error was unseen in 5k user setting.
 
 # 5K users, 100 seconds
-We tested the remaining services, which were not discussed above; User History [Get] and User History Log.
+We tested the remaining services, which were not discussed above; User History [Get] and User History Log, for 5k users, 100 seconds. 
+## Request Summary
+![Request_Summary_3_Pods_5k_Users_history](https://user-images.githubusercontent.com/88348124/157140092-50b4af71-93f1-4670-95e7-3b54c2ebad8b.png)
+The User History [Get] gets the search history of the user. While the User History Log, posts the user search history.
+## Response Time
 
 
