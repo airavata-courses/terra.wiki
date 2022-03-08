@@ -45,4 +45,4 @@ Known issues:
 * Himanshu -- Kubernetes setup, Load testing on weather services and bug fixes in the Java services. 
 * Gowtham -- Kubernetes setup, Bug fixes in Plotting service and Load testing data retrieval and forecast service. 
 
-All of us equally contributed to writing the reports, graphs and write up. We would thank the TA's for their timely help whenever is needed. 
+All of us equally contributed to writing the reports, graphs and write up. We would like to thank all the TA's for their timely help whenever is needed. 
