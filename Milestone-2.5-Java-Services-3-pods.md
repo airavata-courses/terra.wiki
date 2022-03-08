@@ -26,8 +26,9 @@ Compared with the error in the 5k setting, 6k users had fewer errors. Most of th
 # 5K users, 100 seconds
 We tested the remaining services, which were not discussed above; User History [Get] and User History Log, for 5k users, 100 seconds. 
 ## Request Summary
-![Request_Summary_3_Pods_5k_Users_history](https://user-images.githubusercontent.com/88348124/157140092-50b4af71-93f1-4670-95e7-3b54c2ebad8b.png)
-The User History [Get] gets the search history of the user. While the User History Log, posts the user search history.
+![Request_Summary_3_Pods_5k_Users_history](https://user-images.githubusercontent.com/88348124/157140092-50b4af71-93f1-4670-95e7-3b54c2ebad8b.png) <br>
+The User History [Get] gets the search history of the user. While the User History Log posts the user search history.
 ## Response Time
+![Response_Times_3_pods_5K_Users_history](https://user-images.githubusercontent.com/88348124/157140660-9bbe39f7-310d-425e-9be3-05fd58674e42.png)
 
 
