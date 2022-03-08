@@ -111,9 +111,9 @@ Here as the load increased gradually the Kubernetes pod got crashed and was rest
 
 
 ### Conclusion:
-* Spike testing is performed on the plotting and data retrieval service by using smaller ramp up times. 
-* Load testing is performed on the plotting and data retrieval service with increasing load. 
-* All the results are tabulated
+* Spike testing is performed on the plotting and data retrieval service by using smaller ramp up times. Huge number of requests are sent in just 10 seconds.
+* Load testing is performed on the plotting and data retrieval service with increasing load. We tested with 100, 500 and up to 5k concurrent users.
+* With one pod the results are not that great as the pod crashes all the incoming requests are lost until the pod comes back alive. 
 
 
 
