@@ -17,6 +17,7 @@
 3. Checkout to the Kubernetes branch.  
 `git checkout kubernetes-setup`
 4. Execute the commands in the terminal.  
+ `cd Kubernetes\ files/`
  `kubectl apply -f MySQLConfigMap.yaml`  
  `kubectl apply -f MySQLService.yaml`  
  `kubectl apply -f rabbitmq.yaml`  
