@@ -5,7 +5,8 @@
 ## Checklist:
 - [X] Kubernetes setup for all the microservices.
 - [X] Load testing of all the microservices and clearly articulate the results.
-- [X] Fix minor issues in Milestone-1. 
+- [X] Fix minor issues in Milestone-1.
+- [X] Update front-end to be more responsive and increase user-experience by including alert boxes and streamline api calls
 
 ## Installment guide to run Kubernetes services, deployments in your machine. 
 1. Install minikube. [(Reference Link)](https://minikube.sigs.k8s.io/docs/start/).  
