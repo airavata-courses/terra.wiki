@@ -6,6 +6,7 @@
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
+| 2500  | 10  | 23% | Application is unstable |
 | 2708  | 100  | 96% | Application is stable |
 | 5200  | 100  | 65% | Application was down for some time due to massive load |
 
@@ -18,6 +19,7 @@ With 1 pod/replica in the weather forecasting service for 500 users, the error w
 Summary:
 | No of users  | Duration | Success rate | Comment |
 | -- | -- | --- | ------------- | 
+| 3000  | 10  | 33% | Application is unstable |
 | 5746  | 100  | 98% | Application is stable |
 | 7000  | 100  | 86% | Application was down for some time due to massive load but was relatively stable |
 
