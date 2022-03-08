@@ -38,3 +38,9 @@ Load testing is performed using Jmeter. For each service, we tested the maximum 
 
 Known issues:
 * Kubernetes not scaling down when load is decreased. ([#42](https://github.com/airavata-courses/terra/issues/42))
+
+## Contribution:
+
+1. Gowtham -- Kubernetes setup, Bug fixes in Plotting service and Load testing data retrieval and forecast service. 
+2. Saurabh -- Kubernetes setup, Front end Dockerization and several bug fixes. 
+3. Himanshu -- Kubernetes setup, Load testing on weather services. 
