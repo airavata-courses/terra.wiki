@@ -22,7 +22,8 @@ This will just save the environment variables to our localhost which we need to 
 pip3 install python-openstackclient
 openstack floating ip create public
 ```
-3. Paste the IP address you created in the following code and run the following code. We need to modify the IP address,  availability zones and external network in cluster.tfvars data.
+3. Paste the IP address you created in the first line below and run the following code. 
+We need to modify the availability zones and external network in cluster.tfvars file. We have modified it based on our configuration for the project. Please modify it accordingly. 
 ```
   export IP=149.165.152.125
   git clone https://github.com/GowthamChowta/jetstream_kubespray.git &&
@@ -34,11 +35,21 @@ openstack floating ip create public
   git checkout ansible-kub-setup &&
   bash instance_creation.sh
 ```
+4. Kubernetes is installed successfully and all the control node can talk to all the worker nodes now. To test the setup, you can ssh to the master machine and check the nodes connected. 
+```
+ssh ubuntu@$IP
+sudu su
+kubectl get nodes
+```
 
-4. 
+Additional Information:
+For knowing what is the external network you are currently in:
 ```
-  git clone https://github.com/airavata-courses/terra.git && 
-  cd terra && git checkout ansible-kub-setup &&
-  bash instance-creation.sh
+OpenStack network list --external 
 ```
+For knowing the availability zone available for you. 
+```
+Openstack availability zone list
+```
+
 
