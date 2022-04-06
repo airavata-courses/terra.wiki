@@ -8,3 +8,5 @@
 - [X] Build CI-CD pipeline for all the micro services. With just a github commit an entire CI-CD pipeline should be triggered. 
 - [X] Incorporate plotting the Meera -2 dataset. 
 - [X] Solve Thudering Herd Problem.
+- [X] Incorporate message queue style communication where ever possible.
+
