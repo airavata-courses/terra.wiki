@@ -14,7 +14,9 @@ Milestone - 2:
 * [User service  -3 and 5 pods](https://github.com/airavata-courses/terra/wiki/User-services---3-pods-and-5-pods)
 * [Auto Scaling](https://github.com/airavata-courses/terra/wiki/Milestone-2.4-Auto-Scaling-of-Kubernetes-containers.)
 
-Milestone -3:
-[Motivation](https://github.com/airavata-courses/terra/wiki/Motivation)
+Milestone -3:  
+
+[Motivation](https://github.com/airavata-courses/terra/wiki/Motivation)  
 * [Launching instances and setting up Kubernetes](https://github.com/airavata-courses/terra/wiki/Launching-instances-on-Jetstream-using-Ansible-and-setting-up-Kubernetes)
+* [CI-CD pipeline](null)
 * [Solving Thundering Herd Problem](https://github.com/airavata-courses/terra/wiki/Solving-Thundering-Herd-Problem.)
