@@ -1,1 +1,5 @@
-*****
+# We created CI-CD for our project using Jenkins. The steps involved are as follows:
+1. Jenkins will poll any changes pushed in the git repository of the specific branches.
+2. If it finds a push, it builds the image locally.
+3. It then logins to the docker hub and pushes this newly built image.
+4. It then login's to Kubernetes master and restarts the service which was recently updated.
