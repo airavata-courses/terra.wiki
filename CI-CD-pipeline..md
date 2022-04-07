@@ -1,7 +1,8 @@
 ## Goal:
-The goal was to implement continuous integration and continuous deployment for the application.
+The goal was to implement continuous integration and continuous deployment (CI-CD) for the application.
 
-## We created CI-CD for our project using Jenkins. The steps involved are as follows:
+## Steps:
+We created CI-CD for our project using Jenkins. The steps involved are as follows:
 1. Jenkins will poll any changes pushed in the git repository of the specific branches.
 2. If it finds a push, it builds the image locally.
 3. It then logins to the docker hub and pushes this newly built image.
