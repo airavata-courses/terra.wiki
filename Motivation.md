@@ -12,7 +12,8 @@
 
 ## Updated Architechture:
 
-![Group 37 (1)](https://user-images.githubusercontent.com/58596028/162120030-1296227b-7e2e-41ea-abbc-41735901e065.png)
+![Group 37 (2)](https://user-images.githubusercontent.com/58596028/162120561-2311df73-9b86-48c8-99b6-f544a2bf4e56.png)
+
 
 * Message queues are used where ever necessary for inter service communication. 
 * Redis Cache is used for caching the output and for solving the Thundering herd problem using the locking mechanism it provides.
