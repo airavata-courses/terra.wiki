@@ -61,3 +61,20 @@ if r.get(redis-key) == None:
 If there are 10 concurrent requests at the same time with same params. Only the first one will be able to access the server and the other will wait for lock to be available. 
 
 We implemented this for the RADAR service, you can see the implementation in this file.
+
+Testing:
+We did a simple load testing of 5 users requesting the same thing concurrently:
+<img width="1259" alt="image" src="https://user-images.githubusercontent.com/58596028/162126392-be35961e-1cc6-4ee9-97b5-0043b2f03d0d.png">
+
+Output:
+
+<img width="1642" alt="image" src="https://user-images.githubusercontent.com/58596028/162126217-8b411207-b47a-4859-a55d-8f6b177ef65f.png">
+
+Observations:
+* The first request was able to get the lock instantaneously and hit the backend API. The subsequent requests are waiting for the lock to be released. They were waiting for more than 20 seconds. 
+* The first request updates the item in cache and releases the lock.
+* Subsequent items after acquiring the lock just retrieve the item in the cache. 
+
+In the above operation only one request went to the server. All the other requests are waiting for it to complete. To avoid any deadlocks and single point of failure we added timeouts for the time taken for acquiring the lock, and time a lock can be with one request. 
+
+
