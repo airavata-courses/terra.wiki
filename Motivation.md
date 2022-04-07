@@ -10,3 +10,12 @@
 - [X] Solve Thudering Herd Problem.
 - [X] Incorporate message queue style communication where ever possible.
 
+## Updated Architechture:
+
+![Group 37 (1)](https://user-images.githubusercontent.com/58596028/162120030-1296227b-7e2e-41ea-abbc-41735901e065.png)
+
+* Message queues are used where ever necessary for inter service communication. 
+* Redis Cache is used for caching the output and for solving the Thundering herd problem using the locking mechanism it provides.
+
+## Setup:
+We have 2 nodes one will act as master node and one will act as worker node. The master node IP is and the worker node IP is
