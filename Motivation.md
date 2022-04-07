@@ -20,6 +20,11 @@
 
 ## Setup:
 We have 2 nodes one will act as master node and one will act as worker node. The master node IP is and the worker node IP is
+<img width="694" alt="image" src="https://user-images.githubusercontent.com/58596028/162123044-8b3cb7a6-7a09-49f4-b25d-eacc5d52d23f.png">
+
+Here are the services running on those pods:  
+<img width="877" alt="image" src="https://user-images.githubusercontent.com/58596028/162122842-d7d76c6d-4730-41f4-891e-30c155a48a60.png">
+
 
 ## Tasks
 * [Launching instances and setting up Kubernetes](https://github.com/airavata-courses/terra/wiki/Launching-instances-on-Jetstream-using-Ansible-and-setting-up-Kubernetes)
