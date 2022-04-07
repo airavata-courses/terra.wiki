@@ -60,7 +60,7 @@ if r.get(redis-key) == None:
 
 If there are 10 concurrent requests at the same time with same params. Only the first one will be able to access the server and the other will wait for lock to be available. 
 
-We implemented this for the RADAR service, you can see the implementation in this file.
+We implemented this for the RADAR service, you can see the implementation in this [file](https://github.com/airavata-courses/terra/blob/redis-cache/api-gateway/main.py#L67)
 
 Testing:
 We did a simple load testing of 5 users requesting the same thing concurrently:
