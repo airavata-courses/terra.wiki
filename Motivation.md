@@ -20,3 +20,8 @@
 
 ## Setup:
 We have 2 nodes one will act as master node and one will act as worker node. The master node IP is and the worker node IP is
+
+## Tasks
+* [Launching instances and setting up Kubernetes](https://github.com/airavata-courses/terra/wiki/Launching-instances-on-Jetstream-using-Ansible-and-setting-up-Kubernetes)
+* [CI-CD pipeline](https://github.com/airavata-courses/terra/wiki/CI-CD-pipeline.)
+* [Solving Thundering Herd Problem](https://github.com/airavata-courses/terra/wiki/Solving-Thundering-Herd-Problem.)
