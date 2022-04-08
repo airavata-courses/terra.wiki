@@ -12,5 +12,15 @@ We created CI-CD for our project using Jenkins. The steps involved are as follow
 
 ## About the JenkinsFile:
 The JenkinsFile is functional and is monitored for each branch in the application. All the JenkinsFile can be found in branch ``` ci-cd-setup ```
-
-
+### Stages in JenkinsFile:
+```
+stage('Initialize') {
+            steps {
+                script {
+                    properties([pipelineTriggers([pollSCM('* * * * *')])])
+                }
+                git branch: 'ci-cd-setup' , url: 'https://github.com/airavata-courses/terra.git'
+            }
+        }
+```
+This stage is the initializing stage. The Git repository will be monitored on the branch, ``` ci-cs-setup ```. The JenkinsFile will scan for the recent pushes.
