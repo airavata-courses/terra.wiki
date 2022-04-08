@@ -24,3 +24,42 @@ stage('Initialize') {
         }
 ```
 This stage is the initializing stage. The Git repository will be monitored on the branch, ``` ci-cs-setup ```. The JenkinsFile will scan for the recent pushes.
+```
+stage('Image Build') {
+      steps {
+        sh 'docker build -t gauti091/user-management:linux user.session.management/'
+      }
+    }
+```
+If in the previous stage, a push is detected, then, in this stage the image is built based on the recent code changes. The image will be built locally and stored.
+```
+stage('Docker Login') {
+      steps {
+        sh 'echo $DOCKERHUB_CREDENTIALS_PSW | docker login -u $DOCKERHUB_CREDENTIALS_USR --password-stdin'
+      }
+    }
+```
+In this stage, Jenkins will try to log in to the docker hub account. The DockerHub credentials should be stored in the 'Manage Credentials'.
+```
+stage('Docker Push') {
+      steps {
+        sh 'docker push gauti091/user-management:linux'
+      }
+    }
+```
+In this stage, the image built-in stage 2, which was stored locally will be pushed in the docker hub account which was logged in the previous step.
+```
+stage('Deploy image'){
+         steps{
+            sshagent(credentials:['kuber-root-some1']){
+              sh """ssh -tt root@149.165.153.12 -o "StrictHostKeyChecking no"  << EOF
+                   whoami
+                   kubectl get pods
+                   kubectl rollout restart deployment/service-sql
+                   pwd
+                   ls
+                   exit
+                   EOF"""
+          }
+```
+This is an important stage. In this Jenkins will login to the Kubernetes master system and restart the pod. The Kubernetes will pull the recent code changes and deploy the pod. Remember here to generate the ssh-keys. The 'public key' should be copied into the remote server(Here, Kubernetes), and the private key must be stored in ```authorized_keys``` of the Jenkins System/Client machine.
