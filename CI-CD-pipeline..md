@@ -73,9 +73,9 @@ With this, Jenkins will log out of the docker hub. <br>
 Note: the ```sh``` are the shell script commands.
 
 ## Challenges might be faced:
-###``` Public Key(Denied) ```
+``` Public Key(Denied) ``` <br>
 It is because either the public key is not properly added to the remote server ``` authorized_keys ``` or the private key local server ``` authorized_keys ``` 
 ### Multi branch pipeline vs Pipeline:
 If you want the code to be built after a push event trigger in multiple branches then, Multi-branch pipeline would be beneficial. You can store the JenkinsFile in one branch which will monitor another branch then the build will be triggered by two branches. In a multi-branch pipeline, you need to store JenkinsFile in a branch and provide the path while configuring.
-### Jenkins not able to install 
+### Jenkins is not able to install 
 Install JDK first then Jenkins.
