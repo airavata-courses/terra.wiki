@@ -13,6 +13,7 @@ We created CI-CD for our project using Jenkins. The steps involved are as follow
 ## About the JenkinsFile:
 The JenkinsFile is functional and is monitored for each branch in the application. All the JenkinsFile can be found in branch:  ``` ci-cd-setup ```
 ### Stages in JenkinsFile:
+Note: the ```sh``` are the shell script commands.
 ```
 stage('Initialize') {
             steps {
