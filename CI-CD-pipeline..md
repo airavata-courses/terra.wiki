@@ -11,5 +11,6 @@ We created CI-CD for our project using Jenkins. The steps involved are as follow
 6. It logs out of the docker hub.
 
 ## About the JenkinsFile:
-The JenkinsFile is functional and is monitored for each branch in the application. All the JenkinsFile can be found in branch ci-cd-setup
+The JenkinsFile is functional and is monitored for each branch in the application. All the JenkinsFile can be found in branch ``` ci-cd-setup ```
+
 
