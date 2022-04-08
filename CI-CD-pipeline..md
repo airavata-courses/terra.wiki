@@ -11,7 +11,7 @@ We created CI-CD for our project using Jenkins. The steps involved are as follow
 6. It logs out of the docker hub.
 
 ## About the JenkinsFile:
-The JenkinsFile is functional and is monitored for each branch in the application. All the JenkinsFile can be found in branch ``` ci-cd-setup ```
+The JenkinsFile is functional and is monitored for each branch in the application. All the JenkinsFile can be found in branch:  ``` ci-cd-setup ```
 ### Stages in JenkinsFile:
 ```
 stage('Initialize') {
@@ -23,7 +23,7 @@ stage('Initialize') {
             }
         }
 ```
-This stage is the initializing stage. The Git repository will be monitored on the branch, ``` ci-cs-setup ```. The JenkinsFile will scan for the recent pushes.
+This stage is the initializing stage. The Git repository will be monitored on the branch, ``` ci-cs-setup ```. The JenkinsFile will scan for the recent pushes. Remember you can use this technique to trigger build after pushing in the repository instead of configuring WebHooks in the Git.
 ```
 stage('Image Build') {
       steps {
@@ -63,3 +63,12 @@ stage('Deploy image'){
           }
 ```
 This is an important stage. In this Jenkins will login to the Kubernetes master system and restart the pod. The Kubernetes will pull the recent code changes and deploy the pod. Remember here to generate the ssh-keys. The 'public key' should be copied into the remote server(Here, Kubernetes), and the private key must be stored in ```authorized_keys``` of the Jenkins System/Client machine.
+```
+post {
+    always {
+      sh 'docker logout'
+    }
+```
+With this, Jenkins will log out of the docker hub.
+Note: the ```sh``` are the shell script commands.
+
