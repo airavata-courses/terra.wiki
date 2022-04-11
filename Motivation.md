@@ -19,7 +19,7 @@
 * Redis Cache is used for caching the output and for solving the Thundering herd problem using the locking mechanism it provides.
 
 ## Setup:
-We have 2 nodes one will act as master node and one will act as worker node. The master node IP is .. and the worker node IP is.. 
+We have 2 nodes one will act as master node and one will act as worker node. The master node IP is 149.165.153.12 and the worker node IP is 149.165.152.135.   Our application is running on master node.  
 <img width="694" alt="image" src="https://user-images.githubusercontent.com/58596028/162123044-8b3cb7a6-7a09-49f4-b25d-eacc5d52d23f.png">
 
 Here are the services running on those pods:  
