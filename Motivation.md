@@ -1,5 +1,5 @@
 ## Goal:
-* Launch instances and setup Kubernetes with a single script and run the application on it. Build a CI-CD pipeline for all the services.
+* Launch instances and setup Kubernetes with a single script and run the application on it. Build a CI-CD pipeline for all the services. 
 
 
 ## Checklist:
@@ -9,6 +9,7 @@
 - [X] Incorporate plotting the Meera -2 dataset. 
 - [X] Solve Thudering Herd Problem.
 - [X] Incorporate message queue style communication where ever possible.
+- [X] Configure Secrets. 
 
 ## Updated Architechture:
 
@@ -17,6 +18,10 @@
 
 * Message queues are used where ever necessary for inter service communication. 
 * Redis Cache is used for caching the output and for solving the Thundering herd problem using the locking mechanism it provides.
+
+## Configuring Secrets:
+We used Kubernetes config Map to pass the environment variables needed to run the application. Ideally we do not want to push this to public Github. (But for demonstration purpose we did not remove this). You can find all the config maps in this [folder](https://github.com/airavata-courses/terra/tree/ansible-kub-setup/Kubernetes%20files). 
+
 
 ## Setup:
 We have 2 nodes one will act as master node and one will act as worker node. The master node IP is 149.165.153.12 and the worker node IP is 149.165.152.135.   Our application is running on master node.  
