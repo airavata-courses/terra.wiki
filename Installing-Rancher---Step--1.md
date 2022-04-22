@@ -115,5 +115,5 @@ Our rancher is live on: https://js2-154-102.jetstream-cloud.org:32573/
  Note: The username will be 'admin'. 
 
 
-
+We would like to thank Isuru and Abhinav for their support through out the setup. 
 
