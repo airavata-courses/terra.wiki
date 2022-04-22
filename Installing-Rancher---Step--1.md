@@ -111,9 +111,9 @@ Now again find the node port using the above command. The node port might change
 ### Try to access the URL again <https://domainname:nodeport>
 Our rancher is live on: https://js2-154-102.jetstream-cloud.org:32573/
 
-* Lastly, Create password and you are ready to setup Rancher cluster.  
+* Lastly, Create password and you are ready to setup kubernetes cluster.  
  Note: The username will be 'admin'. 
 
 
-We would like to thank Isuru and Abhinav for their support through out the setup. 
+**We would like to thank Isuru and Abhinav for their support through out the setup.** 
 
