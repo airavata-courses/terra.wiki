@@ -20,3 +20,6 @@ Milestone -3:
 * [Launching instances and setting up Kubernetes](https://github.com/airavata-courses/terra/wiki/Launching-instances-on-Jetstream-using-Ansible-and-setting-up-Kubernetes)
 * [CI-CD pipeline](https://github.com/airavata-courses/terra/wiki/CI-CD-pipeline.)
 * [Solving Thundering Herd Problem](https://github.com/airavata-courses/terra/wiki/Solving-Thundering-Herd-Problem.)
+
+Milestone - 4:
+* [Installing Rancher](https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1)
