@@ -44,7 +44,7 @@ ansible_ssh_private_key_file=/Users/chowtagowtham/.ssh/id_rsa
 ## 3. Open a terminal in the cloudman-boot folder. Create a virtual environment and activate it. 
 ```
 python -m venv cust-dev
-source bin/cust-dev/activate
+source cust-dev/bin/activate
 pip install ansible
 ```
 And run the ansible playbook. 
