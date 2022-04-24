@@ -23,4 +23,4 @@ Milestone -3:
 
 Milestone - 4:
 * [Installing Rancher](https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1)
-* [Setting up Kubernetes](https://github.com/airavata-courses/terra/wiki/Step-2:-Setting-up-Kubernetes-cluster-using-Rancher.)
+* [Setting up Kubernetes](https://github.com/airavata-courses/terra/wiki/Step-2:-Setting-up-Kubernetes-cluster-using-Rancher)
