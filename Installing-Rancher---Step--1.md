@@ -111,6 +111,9 @@ Now again find the node port using the above command. The node port might change
 ### Try to access the URL again <https://domainname:nodeport>
 Our rancher is live on: https://js2-154-102.jetstream-cloud.org:32573/
 
+
+Updated IP: (https://custosterrarancher.org:30747/). We lost the old domain, we repeated the same steps on a different domain name. 
+
 * Lastly, Create password and you are ready to setup kubernetes cluster.  
  Note: The username will be 'admin'. 
 
