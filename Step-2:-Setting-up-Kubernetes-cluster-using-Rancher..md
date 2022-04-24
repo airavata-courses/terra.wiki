@@ -1,7 +1,7 @@
 ## Goal: Setup a master-worker K8s cluster using Rancher.
 **Prerequisites:** You need 3 VM's. (To be on safer side, anything above 8GB RAM should be sufficient).
 
-Now that we installed Rancher in step-1. We will setup the Kubernetes cluster from the Rancher UI. 
+Now that we installed Rancher in [Step-1](https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1). We will setup the Kubernetes cluster from the Rancher UI. 
 
 ## 1. Setting up etcd, worker and master. (First VM).
 
@@ -39,6 +39,11 @@ Repeat the above steps for the third VM. Your final dashboard should look someth
 Now, before proceeding to the next steps. You need to create 3 partitions to all the VM's for setting up the Databases. Here is a nice [write up](https://github.com/airavata-courses/CloudElves/wiki/Homework-4:-Custos-Attaching-Volumes-to-Worker-Nodes) from Team CloudElves. Please follow that to attach volumes before proceeding to the next step. 
 
 
+## Known Issues:
+If the first node has only etcd and control planes as roles. There are some DNS issues. This node was not able to resolve the domain name. 
+![image](https://user-images.githubusercontent.com/58596028/165000386-aedb9021-1248-4830-8a1d-37eb5042222b.png)
+I was trying different combinations and observed that If I create the first node as all control,etcd and worker there is no such DNS isssue. I don’t know why this is working..:)
+The issue might be that when resolving the domain name to IP address it is only looking in the kubernetes DNS and not the global DNS. If you found a fix, please comment on this [Issue-54](https://github.com/airavata-courses/terra/issues/54). 
 
 
 
