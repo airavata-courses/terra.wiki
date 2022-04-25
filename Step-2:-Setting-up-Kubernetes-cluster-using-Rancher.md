@@ -29,7 +29,6 @@ So, we have one master and one worker pointing to the same node.
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/58596028/165000003-734b5427-947e-4b56-8bfd-0acec56598b8.png">
 
 3. Copy the command again and run this on the VM (whose IP address we mentioned above). 
-<img width="800" alt="image" src="https://user-images.githubusercontent.com/58596028/165000016-b4d48b1b-0c43-4a99-9342-ea1e6bce80d3.png">
 
 Repeat the above steps for the third VM. Your final dashboard should look something like this.
 
