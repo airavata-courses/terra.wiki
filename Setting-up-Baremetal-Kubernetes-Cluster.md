@@ -20,7 +20,7 @@ This will generate public and private keys. we will use this key later to SSH co
 source <openrc.sh>
 ```  
 This will just save the environment variables to our localhost which we need to connect to the OpenStack python client. 
-To test whether you copied the right openrc.sh file. (optional)
+To test whether you copied the right openrc.sh file.
 ```
 pip3 install python-openstackclient
 openstack flavor list
@@ -29,9 +29,9 @@ You should see the below output:
 <img width="587" alt="image" src="https://user-images.githubusercontent.com/58596028/165875498-afeda0f1-8f97-4a16-8e0d-768cd93ef946.png">
 
    
-3. Make sure you have a public IP available. This can be created in the exosphere environment or running the following command. Ignore this step if you have an public IP address available. (Skip installing OpenStack client if you have installed in the above step.)
+3. Make sure you have a public IP available. This can be created in the exosphere environment or running the following command. Ignore this step if you have an public IP address available. 
 ```
-pip3 install python-openstackclient
+
 openstack floating ip create public
 ```
 Note: This will be the IP address of the master machine. 
