@@ -67,6 +67,8 @@ kubectl get pods -A
 ```
 You should see some pods and they are in running state. 
 
+## Note:
+
 **How to access the master node/worker nodes?**
 
 You can access the master node/worker nodes only from the machine you ran the above ansible scripts. After you ran the above script you can update the authorized keys to login from your local machine itself. 
