@@ -37,7 +37,7 @@ openstack floating ip create public
 Note: This will be the IP address of the master machine. 
 
 3. Copy the contents [instance-creation.sh](https://github.com/airavata-courses/terra/blob/ansible-kub-setup/instance-creation.sh) into your VM (You can create an empty instance-creation.sh file and paste the contents  ). Paste the IP address you created in the first line below and run the following code. 
-The below code will setup 1 master and 2 worker Kubernetes cluster. 
+The below code will setup 1 master and 2 worker Kubernetes cluster. It should take 10-12 mins to setup the cluster.
 
 ```
   export IP=<IP-Address>
