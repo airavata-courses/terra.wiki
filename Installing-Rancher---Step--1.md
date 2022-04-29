@@ -1,3 +1,7 @@
+# Note:
+(Update Apr:28th) There are issues with the communication between the workers when we are creating this setup. I have added a new document that can setup Kubernetes without using Rancher. ([Link](https://github.com/airavata-courses/terra/wiki/Setting-up-Baremetal-Kubernetes-Cluster))
+
+# Rancher Setup:
 Login to the instance where you were assigned a public domain. (public domain of the VM)
 
 ## 1. Setting up SSH:
