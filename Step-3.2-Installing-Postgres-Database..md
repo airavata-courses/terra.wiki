@@ -49,7 +49,7 @@ To connect to your database run the following command, please replace your user 
 You should be able to login to the postgres shell when you run the last command. Also check the logs of the pods to make sure that there are no error messages. 
 
 ## Note:
-* If you faced any issue while setting up postgres and want to start from step-1. 
+* If you faced any issue while setting up postgres and want to start from step-3 (above). 
   * Make sure you delete the persistent volumes properly. 
   * Uninstall the postgres application via helm chart. 
   * Delete the 'keycloak' namespace. 
