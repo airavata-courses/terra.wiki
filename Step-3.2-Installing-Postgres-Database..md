@@ -28,6 +28,7 @@ kubectl apply -f pv2.yaml
 ```
 5. In the [postgresql-values.yaml](https://github.com/apache/airavata-custos/blob/develop/custos-utilities/deployment-scripts/keycloak/postgresql/postgresql-values.yaml) file update the username and password (Line 138 and Line 143). It can be anything you want. 
 ```
+kubectl create namespace keycloak
 helm install keycloak-db-postgresql bitnami/postgresql -f postgresql-values.yaml -n keycloak --version 10.12.3
 ```
 6. Testing the database is up or not. 
