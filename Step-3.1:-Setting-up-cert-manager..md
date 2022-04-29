@@ -21,7 +21,7 @@ cmctl check api
 ```
 You should get a response: **The cert-manager API is ready**
 
-4. Create ClusterIssuer. Copy the file **letsencrypt-prod-cluster-issuer.yaml** from this [repo-directory](https://github.com/apache/airavata-custos/tree/develop/custos-utilities/deployment-scripts/cert-manager).
+4. Create ClusterIssuer. Copy the file **letsencrypt-prod-cluster-issuer.yaml** from this [repo-directory](https://github.com/apache/airavata-custos/tree/develop/custos-utilities/deployment-scripts/cert-manager). Change the email address where mentioned in the yaml file.
 ```
 kubectl apply -f letsencrypt-prod-cluster-issuer.yaml
 ```
