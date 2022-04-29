@@ -74,3 +74,6 @@ You can access the master node/worker nodes only from the machine you ran the ab
 **Not able to see the pods in Master machine?**
 
 Make sure you login as root user using the command. ```sudo su``` and then check for pods.
+
+** The above script will not attach any volumes. We need to do it manually**  
+Here is a nice [write up](https://github.com/airavata-courses/CloudElves/wiki/Homework-4:-Custos-Attaching-Volumes-to-Worker-Nodes) from Team CloudElves. Please follow that to attach volumes before proceeding to the next step. 
