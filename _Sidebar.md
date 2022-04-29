@@ -27,4 +27,4 @@ Milestone - 4:
 * [Setting up Kubernetes without rancher - An easy way](https://github.com/airavata-courses/terra/wiki/Setting-up-Baremetal-Kubernetes-Cluster)
 * Step-3
   * [Setting up cert-manager](https://github.com/airavata-courses/terra/wiki/Step-3.1:-Setting-up-cert-manager.)
-  * [Setting up Postgres] (https://github.com/airavata-courses/terra/wiki/Step-3.2-Installing-Postgres-Database.)
+  * [Setting up Postgres](https://github.com/airavata-courses/terra/wiki/Step-3.2-Installing-Postgres-Database.)
