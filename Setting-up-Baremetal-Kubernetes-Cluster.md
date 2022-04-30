@@ -15,7 +15,7 @@ ssh-keygen
 ```
 This will generate public and private keys. we will use this key later to SSH connect to the instances we create.
 
-2. Copy the openrc.sh file to this instance. You can follow the steps in this [Link](https://docs.jetstream-cloud.org/ui/cli/openrc/) to download the openrc file.  And then Run the following command,
+2. Copy the openrc.sh file to this instance. You can follow the steps in this [Link](https://docs.jetstream-cloud.org/ui/cli/openrc/) to download the openrc file. Remember to just enter the Name and expiration date only. (No need to setup other fields) And then Run the following command, 
 ``` 
 source <openrc.sh>
 ```  
