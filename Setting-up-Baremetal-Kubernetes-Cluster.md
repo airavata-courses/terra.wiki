@@ -61,7 +61,7 @@ ssh ubuntu@<IPADDRESS>
 # Go to root user
 sudo su
 ```
-5. Test the cluster. 
+5. Test the cluster. (make sure you do sudo su before it)
 ```
 kubectl get pods -A
 ```
