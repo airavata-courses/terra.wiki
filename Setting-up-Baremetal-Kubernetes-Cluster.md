@@ -53,7 +53,7 @@ Here is an example format:
 ```
 
 
-4. You can Login to the master instance. using,
+4. If you are not logged-in in master automatically, follow the below step or skip.
 ```
 ssh ubuntu@$IP
 (or)
