@@ -1,4 +1,4 @@
-Using the Python SDK, we will set up the Custos for users. 
+Using the Python SDK, we will set up the Custos and try creating users, groups, entity resources, assigning group, entity, and users, permissions, and keys
 
 # Install Custos python SDK <br>
 ``` pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple custos-sdk==1.0.18 ``` <br>
