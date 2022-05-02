@@ -646,7 +646,7 @@ Resolution: 100 % the admin credentials are wrong.
 1. Apply Custos here : [Link](https://dev.portal.usecustos.org/)
 2. Documentation for reference to apply : [Link](https://cwiki.apache.org/confluence/display/CUSTOS/Tenant+Creation)
 3. For SDK Integration : [Link](https://cwiki.apache.org/confluence/display/CUSTOS/PEARC21%3ACustos+SDK+Hands-On+Exercises)
-4. You can find the Jupyter Notebook we referred [here](https://drive.google.com/file/d/1omnJwAiZiVY1JsMJEbHWUR2j7iP-PfxI/view?usp=sharing)
+4. You can find the Jupyter Notebook we referred [Link](https://colab.research.google.com/drive/1dZWl-h-z5lswor-nNZkPE9LmWChLftl3?usp=sharing)
 <br>
 Thanks to Isuru Ranawaka for his help and support.
 
