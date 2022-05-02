@@ -638,4 +638,4 @@ Resolution: Keep trying. If still does not work, check the secret key, client ke
 Resolution: 100 % the admin credentials are wrong.
 <br>
 <br>
-You can find the Jupyter Notebook we referred [here](https://drive.google.com/file/d/1omnJwAiZiVY1JsMJEbHWUR2j7iP-PfxI/view?usp=sharing).
+You can find the Jupyter Notebook we referred [here](https://drive.google.com/file/d/1omnJwAiZiVY1JsMJEbHWUR2j7iP-PfxI/view?usp=sharing)
