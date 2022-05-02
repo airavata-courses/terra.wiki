@@ -6,7 +6,7 @@ It should successfully the below libraries. (Printed at the end) <br>
 ``` Successfully installed configparser-5.2.0 cryptography-37.0.1 custos-sdk-1.0.18 google-3.0.0 pyopenssl-22.0.0 urllib3-1.25.11 ```
 
 # Setup Custos clients
-This is the most crucial step where we will be authenticating the SDK with Custos. You need a Client key, Secret key, admin username, and admin password. The admin credentials are the credentials you log into the Custos account; where the Custos tenant request is approved. To apply for the Custos tenant, please refer to the <Section> section at the end. <br>
+This is the most crucial step where we will be authenticating the SDK with Custos. You need a Client key, Secret key, admin username, and admin password. The admin credentials are the credentials you log into the Custos account; where the Custos tenant request is approved. To apply for the Custos tenant, please refer to the Apply Custos section at the end. <br>
 Change the four variables discussed above, in the code snippet below. <br>
 ```custos_client_id``` : Your client id <br>
 ```custos_client_sec``` : Custos secret. You can view it after the tenant request is approved. <br>
@@ -642,6 +642,10 @@ Resolution: Keep trying. If still does not work, check the secret key, client ke
 Resolution: 100 % the admin credentials are wrong.
 <br>
 
+# Apply Custos and few resources:
+1. Apply Custos here : [Link](https://dev.portal.usecustos.org/)
+2. Documentation for reference to apply : [Link](https://cwiki.apache.org/confluence/display/CUSTOS/Tenant+Creation)
+3. For SDK Integration : [Link](https://cwiki.apache.org/confluence/display/CUSTOS/PEARC21%3ACustos+SDK+Hands-On+Exercises)
 You can find the Jupyter Notebook we referred [here](https://drive.google.com/file/d/1omnJwAiZiVY1JsMJEbHWUR2j7iP-PfxI/view?usp=sharing)
 <br>
 Thanks to Isuru Ranawaka for his help and support.
