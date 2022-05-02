@@ -236,4 +236,261 @@ Created group id of Read Only Admin: read_only_admin_75e567cf-5064-48c2-8047-ab9
 ...
 Created group id of Gateway User: gateway_user_6d3b78cc-b49e-4b52-a8ae-509f70ef75f4
 ```
+# Alocate users to groups
+Now we will allocate the users defined above to the groups defined above too with following clusters: <be>
+Admin : alice, audery
+Read only admin : sophia,abelota
+Gateway User : abgaill, adalee 
+```
+def allocate_users_to_groups(user_group_mapping):
+    for usr_map in user_group_mapping:
+      try:
+        group_id = created_groups[usr_map['group_name']]
+        print("Assigning user " + usr_map['username'] + " to group " + usr_map['group_name'])
+        val =group_management_client.add_user_to_group(token=b64_encoded_custos_token,
+                                                  username=usr_map['username'],
+                                                  group_id=group_id,
+                                                  membership_type='Member'
+                                                  )
+        resp = MessageToJson(val)
+        print(resp)
+      except Exception as e:
+        print(e)
+        print("User allocation error")
+print("allocate_users_to_groups method is defined")
+```
+Will output as:
+```
+allocate_users_to_groups method is defined
+```
+Now we will call the above function and assign users to groups.
+```
+user_group_mapping = [
+    {
+        'group_name': 'Admin',
+        'username': 'alice'
+    },
+    {
+        'group_name': 'Admin',
+        'username': 'audrey'
+    },
+    {
+        'group_name': 'Read Only Admin',
+        'username': 'sophia'
+    },
+    {
+        'group_name': 'Read Only Admin',
+        'username': 'abelota'
+    },
+    {
+        'group_name': 'Gateway User',
+        'username': 'abigaill'
+    },
+    {
+        'group_name': 'Gateway User',
+        'username': 'adalee'
+    }
+]
 
+try:
+  allocate_users_to_groups(user_group_mapping)
+except Exception:
+  print("please defined method allocate_users_to_groups")
+```
+Will Output as:
+```
+Assigning user abigaill to group Gateway User
+{
+  "status": true
+}
+Assigning user adalee to group Gateway User
+{
+  "status": true
+}
+```
+# Now we will create a group hierarchy. 
+Plan : Assign Admin group as a child of Read Only Admin group
+```
+def allocate_child_group_to_parent_group(gr_gr_mapping):
+    for gr_map in gr_gr_mapping:
+      try:
+        child_id = created_groups[gr_map['child_name']]
+        parent_id = created_groups[gr_map['parent_name']]
+        print("Assigning child group " + gr_map['child_name'] + " to parent group " + gr_map['parent_name'])
+        group_management_client.add_child_group(token=b64_encoded_custos_token,
+                                                parent_group_id=parent_id,
+                                                child_group_id=child_id)
+      except Exception:
+        print("Child group allocation error")
+print("allocate_child_group_to_parent_group method is defined")
+```
+Will Output as:
+```
+allocate_child_group_to_parent_group method is defined
+```
+Now we will call the method and assign the hierarchy.
+```
+child_gr_parent_gr_mapping = [
+    {
+        "child_name": 'Admin',
+        "parent_name": 'Read Only Admin'
+    }
+]
+
+try:
+  allocate_child_group_to_parent_group(child_gr_parent_gr_mapping)
+except Exception:
+  print("please defined method allocate_child_group_to_parent_group")
+```
+Will Output as:
+```
+Assigning child group Admin to parent group Read Only Admin
+```
+# Create permissions. 
+We will create permissions namely, read and write.
+```
+def create_permissions(permissions):
+    for perm in permissions:
+        print("Creating permission " + perm['id'])
+        try:
+         sharing_management_client.create_permission_type(token=b64_encoded_custos_token,
+                                                         client_id=custos_settings.CUSTOS_CLIENT_ID,
+                                                         id=perm['id'],
+                                                         name=perm['name'],
+                                                         description=perm['description'])
+        except Exception:
+           print("Permission may be already created")
+print("create_permissions method is defined")
+```
+Will Output as:
+```
+create_permissions method is defined
+```
+Now we will try to add the permissions.
+```
+permissions = [
+    {
+        'id': 'READ',
+        'name': 'READ',
+        'description': 'Read permission'
+    },
+    {
+        'id': 'WRITE',
+        'name': 'WRITE',
+        'description': 'WRITE permission'
+    }
+]
+try :
+  create_permissions(permissions)
+except Exception:
+  print("please defined method create_permissions")
+```
+Will output as:
+```
+Creating permission READ
+Creating permission WRITE
+```
+# Create Entity Type
+Now we will create entity types.
+```
+def create_entity_types(entity_types):
+    for type in entity_types:
+        print("Creating entity types " + type['id'])
+        try:
+          sharing_management_client.create_entity_type(token=b64_encoded_custos_token,
+                                                     client_id=custos_settings.CUSTOS_CLIENT_ID,
+                                                     id=type['id'],
+                                                     name=type['name'],
+                                                     description=type['description'])
+        except Exception:
+          print("Entity type may be already created")
+print("create_entity_types method is defined")
+```
+Will output as:
+```
+create_entity_types method is defined
+```
+Now we will create the entities:
+```
+entity_types = [
+    {
+        'id': 'PROJECT',
+        'name': 'PROJECT',
+        'description': 'PROJECT entity type'
+    },
+    {
+        'id': 'EXPERIMENT',
+        'name': 'EXPERIMENT',
+        'description': 'EXPERIMENT entity type'
+    }
+]
+try :
+  create_entity_types(entity_types)
+except Exception:
+  print("please defined method create_entity_types")
+```
+Will output as:
+```
+Creating entity types PROJECT
+Creating entity types EXPERIMENT
+```
+# Register Entity
+Now we will register the entity
+```
+def register_resources(resources):
+    for resource in resources:
+        id =  resource['name'].join(random.choice(string.ascii_letters) for x in range(5))
+        resource_ids.append(id)
+        resource['id']=id
+        print("Register resources " + resource['name'] + " generated ID : "+resource['id'] )
+        sharing_management_client.create_entity(token=b64_encoded_custos_token,
+                                                client_id=custos_settings.CUSTOS_CLIENT_ID,
+                                                id=resource['id'],
+                                                name=resource['name'],
+                                                description=resource['description'],
+                                                owner_id=resource['user_id'],
+                                                type=resource['type'],
+                                                parent_id='')
+print("register_resources method is defined")
+```
+Will output as:
+```
+register_resources method is defined
+```
+Now we will register the experiments
+```
+resources = [
+    {
+        'name': 'SEAGRD_EXP',
+        'description': 'Register an experiment',
+        'user_id': admin_user_name,
+        'type': 'EXPERIMENT'
+    }
+]
+try:   
+  register_resources(resources)
+except Exception as e:
+  print("Please defined method register_resources")
+```
+Will output as:
+```
+Register resources SEAGRD_EXP generated ID : sSEAGRD_EXPkSEAGRD_EXPrSEAGRD_EXPLSEAGRD_EXPP
+```
+# Sharing resources
+Now we will share the resources with the permission we defined above to the groups we defined above.
+```
+def share_resource_with_group(gr_sharings):
+    for shr in gr_sharings:
+      try:
+        group_id = created_groups[shr['group_name']]
+        print("Sharing entity " + shr['entity_id'] + " with group " + shr['group_name'] + " with permission " + shr[
+            'permission_type'])
+        sharing_management_client.share_entity_with_groups(token=b64_encoded_custos_token,
+                                                           client_id=custos_settings.CUSTOS_CLIENT_ID,
+                                                           entity_id=shr['entity_id'],
+                                                           permission_type=shr['permission_type'],
+                                                           group_id=group_id)
+      except Exception as e:
+        print("Sharing may be already created: "+ str(e))
+print("share_resource_with_group method is defined")
+```
