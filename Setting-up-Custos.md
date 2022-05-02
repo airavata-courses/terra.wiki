@@ -630,3 +630,12 @@ Will Output as:
   "privateKey": "-----BEGIN RSA PRIVATE KEY-----\n ITS_PRIVATE_!! RSA PRIVATE KEY-----\n"
 }
 ```
+# Known Issues:
+Some of the issues we faced are the following: <be>
+1. ``` Login user test Error occurred in token, probably due to invalid parameters ```
+Resolution: Keep trying. If still does not work, check the secret key, client key, and admin credentials.
+2. ``` invalid_grant Invalid user credentials ```
+Resolution: 100 % the admin credentials are wrong.
+<br>
+<br>
+You can find the Jupyter Notebook we referred [here](https://drive.google.com/file/d/1omnJwAiZiVY1JsMJEbHWUR2j7iP-PfxI/view?usp=sharing).
