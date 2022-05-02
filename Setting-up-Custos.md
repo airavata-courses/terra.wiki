@@ -112,7 +112,7 @@ def register_users(users):
           print("User may be already exist")
 print("register_users method is defined")
 ```
-Will Output as: <be>
+Will Output as: <br>
 ```
 register_users method is defined
 ```
