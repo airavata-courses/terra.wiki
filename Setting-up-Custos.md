@@ -6,7 +6,7 @@ It should successfully the below libraries. (Printed at the end) <br>
 ``` Successfully installed configparser-5.2.0 cryptography-37.0.1 custos-sdk-1.0.18 google-3.0.0 pyopenssl-22.0.0 urllib3-1.25.11 ```
 
 # Setup Custos clients
-This is the most crucial step where we will be authenticating the SDK with Custos. You need a Client key, Secret key, admin username, and admin password. The admin credentials are the credentials you log into the Custos account; where the Custos tenant request is approved. To apply for the Custos tenant, please refer to the <Section> section at the end.
+This is the most crucial step where we will be authenticating the SDK with Custos. You need a Client key, Secret key, admin username, and admin password. The admin credentials are the credentials you log into the Custos account; where the Custos tenant request is approved. To apply for the Custos tenant, please refer to the <Section> section at the end. <br>
 Change the four variables discussed above, in the code snippet below.
 ```
 import os
