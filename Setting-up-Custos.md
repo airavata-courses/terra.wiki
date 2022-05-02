@@ -197,7 +197,7 @@ def create_groups(groups):
         print(e)
         print("Group may be already created")
 print("create_groups method is defined")
-``` <br>
+``` 
 Will Output as:
 ```
 create_groups method is defined
