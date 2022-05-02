@@ -28,8 +28,8 @@ try :
 # read settings
   custos_settings = CustosServerClientSettings(custos_host='custos.scigap.org',
                  custos_port='31499', 
-                 custos_client_id='CUSTOS_CLIENT_KEY',
-                  custos_client_sec='CUSTOS_SECRET_KEY')
+                 custos_client_id='CUSTOS_CLIENT_ID_MAN',
+                  custos_client_sec='CUSTOS_SECRET_KEY_MAN')
 
 # create custos user management client
   user_management_client = UserManagementClient(custos_settings)
@@ -53,8 +53,8 @@ try :
 
   created_groups = {}
 
-  admin_user_name = "ADMIN_USER_NAME"
-  admin_password = "ADMIN_USER_PASSWORD"
+  admin_user_name = "I_WONT_SHARE_MY_USER_NAME"
+  admin_password = "GUESS_IT_IF_YOU_CAN"
    
   resource_ids = []
   print("Successfully configured all custos clients")
