@@ -85,7 +85,7 @@ try:
 except Exception as e:
   print("verifiy_user is not defined or user may not be created  in the teanant"+ str(e))
 ```
-Should output as: (Last Few Lines)
+Will output as: (Last Few Lines)
 ```
  Updating user profile...  
  User  ADMIN_USER_NAME successfully logged in and updated profile
@@ -115,6 +115,8 @@ print("register_users method is defined")
 Will Output as: <br>
 ```
 register_users method is defined
+```
+Now we will define users, and call the function above.
 ```
 users = [
     {
