@@ -1,1 +1,1 @@
-ToDo: jupyter notebook cells and o/p's
+Just hit ctrl+Enter (For Windows, Mac, no idea)
