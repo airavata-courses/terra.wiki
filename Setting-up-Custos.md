@@ -632,7 +632,7 @@ Will Output as:
 ```
 # Known Issues:
 Some of the issues we faced are the following: <br>
-1. ``` Login user test Error occurred in token, probably due to invalid parameters ```
+1. ``` Login user test Error occurred in token, probably due to invalid parameters ``` <br>
 Resolution: Keep trying. If still does not work, check the secret key, client key, and admin credentials.
 2. ``` invalid_grant Invalid user credentials ``` <br>
 Resolution: 100 % the admin credentials are wrong.
