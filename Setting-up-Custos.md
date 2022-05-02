@@ -92,4 +92,146 @@ Should output as: (Last Few Lines)
 Successfully verified user
 ```
 Refer the Known Issues section below if you encounter any issues.
+# Register new users <be>
+If the above steps go well, we are 99% done. <be>
+Using the code snippet below, we will register users in our system.
+```
+def register_users(users):
+    for user in users:
+        print("Registering user: " + user['username'])
+        try:
+          user_management_client.register_user(token=b64_encoded_custos_token,
+                                             username=user['username'],
+                                             first_name=user['first_name'],
+                                             last_name=user['last_name'],
+                                             password=user['password'],
+                                             email=user['email'],
+                                             is_temp_password=False)
+          user_management_client.enable_user(token=b64_encoded_custos_token, username=user['username'])
+        except Exception:
+          print("User may be already exist")
+print("register_users method is defined")
+```
+Will Output as: <be>
+```
+register_users method is defined
+```
+users = [
+    {
+        'username': 'alice',
+        'first_name': 'Alice',
+        'last_name': 'Aron',
+        'password': '12345678',
+        'email': 'alice@gmail.com'
+    },
+    {
+        'username': 'audrey',
+        'first_name': 'Audrey',
+        'last_name': 'Aron',
+        'password': '12345678',
+        'email': 'audrey@gmail.com'
+    },
+    {
+        'username': 'sophia',
+        'first_name': 'Sophia',
+        'last_name': 'Aron',
+        'password': '12345678',
+        'email': 'sophia@gmail.com'
+    },
+    {
+        'username': 'abelota',
+        'first_name': 'Abelota',
+        'last_name': 'Aron',
+        'password': '12345678',
+        'email': 'abelota@gmail.com'
+    },
+    {
+        'username': 'abigaill',
+        'first_name': 'Abigaill',
+        'last_name': 'Aron',
+        'password': '12345678',
+        'email': 'abigaill@gmail.com'
+    },
+    {
+        'username': 'adalee',
+        'first_name': 'Adalee',
+        'last_name': 'Aron',
+        'password': '12345678',
+        'email': 'adalee@gmail.com'
+    }
+]
+
+try:  
+ register_users(users)
+except Exception:
+ print("please defined method register_users")
+```
+Will Output as: <br>
+```
+Registering user: alice
+Registering user: audrey
+Registering user: sophia
+Registering user: abelota
+Registering user: abigaill
+Registering user: adalee
+```
+# Creating Groups
+Now we will create groups. Namely, Admin, read only, and Gateway. <be>
+```
+def create_groups(groups):
+    for group in groups:
+      try:
+        print("Creating group: " + group['name'])
+        grResponse = group_management_client.create_group(token=b64_encoded_custos_token,
+                                                           name=group['name'],
+                                                           description=group['description'],
+                                                           owner_id=group['owner_id'])
+        resp = MessageToJson(grResponse)
+        print(resp)
+        respData = json.loads(resp)
+        print("Created group id of "+ group['name'] + ": " +respData['id'] )
+        created_groups[respData['name']] = respData['id']
+      except Exception as e:
+        print(e)
+        print("Group may be already created")
+print("create_groups method is defined")
+``` <br>
+Will Output as:
+```
+create_groups method is defined
+```
+Now we will call this method and define groups.
+```
+groups = [
+    {
+        'name': 'Admin',
+        'description': 'Group for gateway read only admins',
+        'owner_id': admin_user_name
+    },
+    {
+        'name': 'Read Only Admin',
+        'description': 'Group for gateway admins',
+        'owner_id': admin_user_name
+    },
+    {
+        'name': 'Gateway User',
+        'description': 'Group  for gateway users',
+        'owner_id': admin_user_name
+    }
+]
+try :
+  create_groups(groups)
+except Exception as e:
+  print(e)
+  print("please defined method create_groups")
+```
+Should Output as: <br>
+```
+...
+Created group id of Admin: admin_d81cc205-9713-449d-bbb2-80d2773b4a50
+...
+Created group id of Read Only Admin: read_only_admin_75e567cf-5064-48c2-8047-ab9a55ce395d
+...
+Created group id of Gateway User: gateway_user_6d3b78cc-b49e-4b52-a8ae-509f70ef75f4
+```
 
