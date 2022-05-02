@@ -494,3 +494,104 @@ def share_resource_with_group(gr_sharings):
         print("Sharing may be already created: "+ str(e))
 print("share_resource_with_group method is defined")
 ```
+Will output as:
+```
+share_resource_with_group method is defined
+```
+Now we will share the experiment resource as read only 
+```
+gr_sharings = [{
+
+    "entity_id": resource_ids[0],
+    "permission_type": "READ",
+    "type": "EXPERIMENT",
+    "group_name": 'Read Only Admin'
+}]
+try:
+  share_resource_with_group(gr_sharings)
+except Exception as e:
+  print("please defined method share_resource_with_group")
+```
+Will output as:
+```
+Sharing entity sSEAGRD_EXPkSEAGRD_EXPrSEAGRD_EXPLSEAGRD_EXPP with group Read Only Admin with permission READ
+```
+# Share entity with a user
+Now we will share the entity defined above with the users.
+```
+def share_resource_with_user(sharings):
+    for shr in sharings:
+      try:
+        print("Sharing entity " + shr['entity_id'] + " with user " + shr['user_id'] + " with permission " + shr[
+            'permission_type'])
+        sharing_management_client.share_entity_with_users(token=b64_encoded_custos_token,
+                                                          client_id=custos_settings.CUSTOS_CLIENT_ID,
+                                                          entity_id=shr['entity_id'],
+                                                          permission_type=shr['permission_type'],
+                                                          user_id=shr['user_id']
+                                                          )
+      except Exception as e:
+        print("Sharing error :"+str(e))
+print("share_resource_with_user method is defined")
+```
+Will output as:
+```
+share_resource_with_user method is defined
+```
+Now we will share the entity resource as permission read to user defined above.
+```
+sharings = [
+    {
+        "entity_id": resource_ids[0],
+        "permission_type": "READ",
+        "type": "EXPERIMENT",
+        "user_id": "abigaill"
+    }
+]
+try :  
+   share_resource_with_user(sharings)
+except Exception as e:
+   print("Please defined method share_resource_with_user")
+```
+Will Output as:
+```
+Sharing entity sSEAGRD_EXPkSEAGRD_EXPrSEAGRD_EXPLSEAGRD_EXPP with user abigaill with permission READ
+```
+# Evaluate the permission
+Now we will evaluate the permission and verify the setup
+```
+def check_user_permissions(users):
+    for user in users:
+      try:
+        access = sharing_management_client.user_has_access(token=b64_encoded_custos_token,
+                                                           client_id=custos_settings.CUSTOS_CLIENT_ID,
+                                                           entity_id=resource_ids[0],
+                                                           permission_type="READ",
+                                                           user_id=user['username'])
+        usr = user['username']
+        print("Access for user " + usr + " : " + str(access))
+      except Exception as e:
+        print("Permission checking error "+ str(e))
+print("check_user_permissions is defined")
+```
+Will output as:
+```
+check_user_permissions is defined
+```
+Now we will check the permissions of our users
+```
+try: 
+ check_user_permissions(users)
+except Exception as e:
+ print(e)
+ print("please defined methos check_user_permissions")
+```
+Will output as:
+```
+Access for user alice : True
+Access for user audrey : True
+Access for user sophia : True
+Access for user abelota : True
+Access for user abigaill : True
+Access for user adalee : False
+```
