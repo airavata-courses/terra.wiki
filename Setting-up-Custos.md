@@ -1,8 +1,8 @@
 Using the Python SDK, we will set up the Custos for users. 
 
-# Install Custos python SDK
-``` pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple custos-sdk==1.0.18 ```
-It should successfully the below libraries. (Printed at the end)
+# Install Custos python SDK <br>
+``` pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple custos-sdk==1.0.18 ``` <br>
+It should successfully the below libraries. (Printed at the end) <br>
 ``` Successfully installed configparser-5.2.0 cryptography-37.0.1 custos-sdk-1.0.18 google-3.0.0 pyopenssl-22.0.0 urllib3-1.25.11 ```
 
 # Setup Custos clients
