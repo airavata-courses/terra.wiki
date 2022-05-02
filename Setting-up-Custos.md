@@ -595,3 +595,38 @@ Access for user abelota : True
 Access for user abigaill : True
 Access for user adalee : False
 ```
+# Secret Management
+It's secret ;) <be>
+Create SSH Key
+```
+def create_SSH_key(user_id,description):
+ response = resource_secret_client.add_ssh_credential(token=b64_encoded_custos_token,client_id=custos_settings.CUSTOS_CLIENT_ID,
+                                                      owner_id=user_id,description=description)
+ return response.token
+```
+Fetch SSH Key
+```
+def get_SSH_key(token):
+ return resource_secret_client.get_ssh_credential(token=b64_encoded_custos_token,client_id=custos_settings.CUSTOS_CLIENT_ID,ssh_credential_token=token)
+```
+Run create SSH Key and Fetch SSH key
+```
+token = create_SSH_key(admin_user_name,'SSH for gateway')
+sharing_management_client.create_entity(token=b64_encoded_custos_token,
+                                                client_id=custos_settings.CUSTOS_CLIENT_ID,
+                                                id=token,
+                                                name='SSH Key',
+                                                description='SSH for gateway',
+                                                owner_id=admin_user_name,
+                                                type='SECRET',
+                                                parent_id='')
+value = get_SSH_key(token)
+print(value)
+```
+Will Output as:
+```
+  "passphrase": "ec784294-26c3-408e-9469-37ae161acc07",
+  "publicKey": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDBOtVWTABsON3tjf3wK9xR/lBSbWBZP7OFe/+okCNk0Uaxfu+7hTYIFGAXxuB9+QKa+AA7rvf34m1blm8SIje8NIF84yzn2so8VYNl+nj8d+DK4XswpIzLRwilTUQvCDk0rMeqsXPs8yGN+zldE/Ee8eSLQEyAjh9j2CLyye2+PhAqPDzbSLzjhNpUBtgD+IR9dTr2hMJz38+VCyx6OAAd+arzkJli+paLuDOQSXj2tGOKj7A9L72yk9pImc4Mq3Ml4ETSGD7z+0ou7wVczIJGATRahoKCyg9IlwTLwlge5BRs8uXRVB3R3SJWpy3n3J4OkFd8n5/cPS0vlWcc9vbB \n",
+  "privateKey": "-----BEGIN RSA PRIVATE KEY-----\n ITS_PRIVATE_!! RSA PRIVATE KEY-----\n"
+}
+```
