@@ -1,9 +1,5 @@
 ### Prerequisite:
-Make sure three volumes are attached to all the worker nodes. You can check the setup in this link: [Team-CloudElves-volume-setup](https://github.com/airavata-courses/CloudElves/wiki/Homework-4:-Custos-Attaching-Volumes-to-Worker-Nodes).  
-```
-df -h
-```
-You should see the below output in all the worker nodes.
+A working Kubernetes cluster. 
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/58596028/165882064-a89a5805-4b10-42e4-a525-a1c01a702953.png">
 
