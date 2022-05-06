@@ -28,4 +28,3 @@ Milestone - 4:
 * [Custos deployment](https://github.com/airavata-courses/terra/wiki/Custos-deployment-on-Jetstream)
 * [Setting up Python SDK](https://github.com/airavata-courses/terra/wiki/Setting-up-Custos)
 * [All about Custos and testing strategies](https://github.com/airavata-courses/terra/wiki/All-about-custos-and-testing-strategies.)
-* [Testing Custos](https://github.com/airavata-courses/terra/wiki/Testing-Custos)
