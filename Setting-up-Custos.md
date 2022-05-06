@@ -10,8 +10,8 @@ This is the most crucial step where we will be authenticating the SDK with Custo
 Change the four variables discussed above, in the code snippet below. <br>
 ```custos_client_id``` : Your client id <br>
 ```custos_client_sec``` : Custos secret. You can view it after the tenant request is approved. <br>
-```admin_user_name``` : The username of Custos account which you used for login; and also for the account where the tenant request is approved. <br>
-```admin_password``` : The password of Custos account which you used for login; and also for the account where the tenant request is approved.
+```admin_user_name``` : The username of Custos account which you used while creating the tenant. <br>
+```admin_password``` : The password of Custos account which you used while creating the tenant. <br>
 ```
 import os
 import json
