@@ -1,3 +1,4 @@
+Prerequisites: Setting up the SDK. [Link](https://github.com/airavata-courses/terra/wiki/Setting-up-Custos)  
 Host: js-169-225.jetstream-cloud.org
 
 
