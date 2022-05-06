@@ -1,10 +1,11 @@
 For the Custos which we built and deployed on our own, we performed Endurance Testing. <br>
 Endurance Testing: It is one type of performance testing where the testing is conducted to evaluate the behavior of the system when a significant workload is given continuously <br>
-We tested our application with 100 users, with 50 loops for 17 services, totalling to 85000 samples/requests.
+We tested our application with multiple sets of user settings. The application was well until 1000 samples for each request(Ignoring a few minimal failures) so we pushed it harder to 100 users, with 50 loops for 17 services, totaling 85000 samples/requests. The results were not as expected as compared with the failures with 1000 samples one. So we are sharing those results, considering the worst-case scenario.
 # Overall Summary:
 We tried a setting of 100 users with 50 loops.
 ![RS_2](https://user-images.githubusercontent.com/88348124/167206549-e2e86db4-7381-4000-a199-00234c3cc2c3.png) <br>
 The system was stable at the beginning, but slowly the performance deterroted. 
-
+## Statistics:
+![Stats](https://user-images.githubusercontent.com/88348124/167207096-eb934ca0-1aeb-44d0-9022-5e749bfef647.png)
 
 
