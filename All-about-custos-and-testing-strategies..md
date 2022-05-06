@@ -31,7 +31,7 @@ Host: js-169-225.jetstream-cloud.org
 
 
 ### Test strategy:
-Goal: We are load testing to see where our custos setup is breaking. 
+Goal: We are load testing to see where our custos setup is breaking. We want to try different number of users with different ramp up times and see how the application we setup is behaving.
 
 Scenario -1 :
 We have tested up to 16 end points with 50 concurrent users and 1 seconds ramp up time. 
