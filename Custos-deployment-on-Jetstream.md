@@ -59,7 +59,7 @@ Sol: The solution was to use 'postgres' for both username as password. Using 'po
 
 And many more..
 
-It was a great lesson for us to understand how important is the documentation is. We wish the documentation can be improved. Without external help from Isuru it would have been a challenging task to deploy all the services.  But thanks to Isuru for his time and the utility scripts for deploying in custos. 
+It was a great lesson for us to understand how important is the documentation is. We wish the documentation was more friendly.   But thanks to Isuru for his time and the utility scripts for deploying in custos, without him it would have been an impossible task to all of us.  
 
 
 
