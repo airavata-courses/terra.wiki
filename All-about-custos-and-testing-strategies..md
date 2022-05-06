@@ -15,7 +15,7 @@
 Once the user is authenticated, say via Google. The user is given a token which can be used to talk with the micro-services/rest API's securely. 
 
 #### Hashicorp and Vault
-In custos Hashicorp vault is used for secrets management. It is safely manage secrets & protect sensitive data. 
+In custos Hashicorp vault is used for secret management. It safely manages secrets & protects sensitive data. 
 
 
 ### How tenant is registered?
@@ -31,10 +31,10 @@ Host: js-169-225.jetstream-cloud.org
 
 
 ### Test strategy:
-Goal: We are load testing to see where our custos setup is breaking. We want to try different number of users with different ramp up times and see how the application we setup is behaving.
+Goal: We are load testing to see where our custos setup is breaking. We want to try different number of users with different ramp-up times and see how the application we set up is behaving.
 
 Scenario -1 :
-We have tested up to 16 end points with 50 concurrent users and 1 seconds ramp up time. 
+We have tested up to 16 endpoints with 50 concurrent users and 1 seconds ramp up time. 
 
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/58596028/167054047-a5207aeb-3f29-4d24-8dd7-c4ffdb4fb7ea.png">
@@ -50,11 +50,11 @@ Labels:
 
 Observations:
 * Mostly the user services are seen with a higher failure rate. The one pod that is always crashing was iam-admin-core-service. Most other pods were stable during the test. 
-* This pod can be a single point of failure for several user activity end points. 
+* This pod can be a single point of failure for several user activity endpoints. 
 What could we do to improve it?
-* Increase the memory limits, increase number of pods. (Basically autoscaling based on load).
-* Every operation might have involved talking with keycloak pod for authentication/token verification. Instead of directly talking to keycloak if there is a way for the microservice to validate the token crediential in the service itself. It would have reduced the impact on the IAM service. 
-* Although we were not sure but we were wondering if vault is really necessary when we have keycloak. If keycloak can also act as a secret management service we could have combined the services. 
+* Increase the memory limits, increase the number of pods. (Basically autoscaling based on load).
+* Every operation might have involved talking with keycloak pod for authentication/token verification. Instead of directly talking to keycloak if there is a way for the microservice to validate the token credential in the service itself. It would have reduced the impact on the IAM service. 
+* Although we were not sure we were wondering if vault is really necessary when we have keycloak. If keycloak can also act as a secret management service we could have combined the services. 
 
 Note: We were using a simple vanilla custos setup on a Kubernetes cluster with only 2 worker nodes, our results can be misleading. 
 
