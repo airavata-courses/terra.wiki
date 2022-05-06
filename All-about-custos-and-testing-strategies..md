@@ -48,6 +48,23 @@ Transactions per seconds:
 Labels:   
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/58596028/167054483-0709522c-9d3d-4e1e-bcbe-abf18e7d2eb2.png">  
 
+### Scenario - 2:
+Endurance Testing: It is one type of performance testing where the testing is conducted to evaluate the behavior of the system when a significant workload is given continuously <br>
+We tested our application with multiple sets of user settings. The application was well until 1000 samples for each request (Ignoring a few minimal failures) so we pushed it harder to 100 users, with 50 loops for 17 services, totaling 85000 samples/requests. The results were not as expected as compared with the failures with 1000 samples one. So we are sharing those results, considering the worst-case scenario.
+
+#### We tried a setting of 100 users with 50 loops. 
+For user management APIs, the loop around time was 120 seconds, just to test a different setting.
+![RS_2](https://user-images.githubusercontent.com/88348124/167206549-e2e86db4-7381-4000-a199-00234c3cc2c3.png) <br>
+The system was stable at the beginning, but slowly the performance deteriorated. 
+#### Statistics:
+![Stats](https://user-images.githubusercontent.com/88348124/167207096-eb934ca0-1aeb-44d0-9022-5e749bfef647.png)
+As we can see above, most of the requests failed for user-management APIs. The update user profile, Get users, reset password, and get user status, were all part of user-management APIs. The same services had a higher failure rate for the already deployed custos.
+#### Response Times:
+![Response_Times](https://user-images.githubusercontent.com/88348124/167212270-979aef18-fe1a-4cef-8207-205f07af2606.png) <br>
+The response time increased with an increase in requests. Nearly for all services, the response time was higher. The create group service had the highest response time in the end.
+
+
+
 Observations:
 * Mostly the user services are seen with a higher failure rate. The one pod that is always crashing was iam-admin-core-service. Most other pods were stable during the test. 
 * This pod can be a single point of failure for several user activity endpoints. 
@@ -55,6 +72,8 @@ What could we do to improve it?
 * Increase the memory limits, increase the number of pods. (Basically autoscaling based on load).
 * Every operation might have involved talking with keycloak pod for authentication/token verification. Instead of directly talking to keycloak if there is a way for the microservice to validate the token credential in the service itself. It would have reduced the impact on the IAM service. 
 * Although we were not sure we were wondering if vault is really necessary when we have keycloak. If keycloak can also act as a secret management service we could have combined the services. 
+
+
 
 Note: We were using a simple vanilla custos setup on a Kubernetes cluster with only 2 worker nodes, our results can be misleading. 
 
