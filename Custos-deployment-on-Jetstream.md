@@ -45,6 +45,23 @@ Response:
     "msg": "Use Base64 encoded clientId:clientSecret as auth token for authorization, Credentials are activated after admin approval"
 }
 ```
+Login to keycloak and set the supertenant to true for id with 10000002. 
+Activating the tenant
+```
+{
+"client_id":"custos-udthvb74xlxarpeyvzje-10000002",
+"status":"ACTIVE",
+"super_tenant":true,
+"updatedBy":"user"
+}
+```
+Response:
+```
+{
+    "tenant_id": "10000002",
+    "status": "ACTIVE"
+}
+```
 
 ### Challenges:
 
