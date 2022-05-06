@@ -16,7 +16,7 @@ Now that we installed Rancher in [Step-1](https://github.com/airavata-courses/te
 7. Now, copy the command and run this command on the VM whose IP address you mentioned. 
 8. After a minute you should get a message. Node registered.  
 Wait for 5-10 mins. You should see the cluster to be in Active state.   
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/58596028/164999821-650c0673-0d88-497a-972e-6b8a6b3e9d35.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/58596028/164999821-650c0673-0d88-497a-972e-6b8a6b3e9d35.png"> <br>
 Refer Known Issues below, if not in Active stage. <br>
 <br>
 So, we have one master and one worker pointing to the same node. 
