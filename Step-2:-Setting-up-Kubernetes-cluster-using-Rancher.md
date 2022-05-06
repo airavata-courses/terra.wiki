@@ -45,7 +45,7 @@ Now, before proceeding to the next steps. You need to create 3 partitions to all
 I was trying different combinations and observed that If I create the first node as all control,etcd and worker there is no such DNS isssue. I don’t know why this is working..:)
 The issue might be that when resolving the domain name to IP address it is only looking in the kubernetes DNS and not the global DNS. If you found a fix, please comment on this [Issue-54](https://github.com/airavata-courses/terra/issues/54).  <br>
 2. Error in Rancher UI -> "cattle-cluster-not-found" <br> 
-FIX: Go to settings -> scroll down and srach for "telemetry-opt" -> Edit it -> from the drop down chose "in".
+FIX: Go to settings -> scroll down and search for "telemetry-opt" -> Edit it -> from the drop-down chose "in".
 
 
 
