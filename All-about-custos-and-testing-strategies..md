@@ -58,7 +58,7 @@ For user management APIs, the loop around time was 120 seconds, just to test a d
 The system was stable at the beginning, but slowly the performance deteriorated. 
 #### Statistics:
 ![Stats](https://user-images.githubusercontent.com/88348124/167207096-eb934ca0-1aeb-44d0-9022-5e749bfef647.png)
-As we can see above, most of the requests failed for user-management APIs. The update user profile, Get users, reset password, and get user status, were all part of user-management APIs. The same services had a higher failure rate for the already deployed custos.
+As we can see above, most of the requests failed for user-management APIs. The "update user profile", "Get users", "reset password", and "get user status", were all part of user-management APIs. The same services had a higher failure rate for the already deployed custos.
 #### Response Times:
 ![Response_Times](https://user-images.githubusercontent.com/88348124/167212270-979aef18-fe1a-4cef-8207-205f07af2606.png) <br>
 The response time increased with an increase in requests. Nearly for all services, the response time was higher. The create group service had the highest response time in the end.
